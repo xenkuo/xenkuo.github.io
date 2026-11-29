@@ -21,22 +21,17 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Set up Ruby
-        uses: ruby/setup-ruby@v1
+      - name: Build Jekyll with GitHub Pages environment
+        uses: actions/jekyll-build-pages@v1
         with:
-          ruby-version: '3.2'
-          bundler-cache: true
+          source: ./
+          destination: ./_site
 
-      - name: Build Jekyll site
-        run: bundle exec jekyll build --destination _site
-
-      - name: Deploy to edgeone-dist branch
+      - name: Publish build to edgeone-dist branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git fetch origin edgeone-dist || true
-          git checkout --orphan edgeone-dist-tmp
-          git rm -rf --cached . >/dev/null 2>&1 || true
+          cp _config.yml /tmp/_config.yml.bak 2>/dev/null || true
           find . -mindepth 1 -maxdepth 1 ! -name '_site' ! -name '.git' -exec rm -rf {} +
           cp -R _site/. .
           rm -rf _site
