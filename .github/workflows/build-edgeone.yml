@@ -25,9 +25,6 @@ jobs:
           source: ./
           destination: ./_site
 
-      - name: Add nojekyll marker
-        run: touch _site/.nojekyll
-
       - name: Publish build to edgeone-dist branch
         uses: peaceiris/actions-gh-pages@v4
         with:
