@@ -10,7 +10,7 @@ software_application:
   name: comNG Pro
   category: DeveloperApplication
   operating_system: Windows 10 version 1809 or later; Windows 11 (x64)
-  store_url: https://apps.microsoft.com/detail/9PFHJR0XMQSR
+  store_url: https://apps.microsoft.com/detail/9PFHJR0XMQSR?utm_source=xenkuo.github.io&utm_medium=software_page&utm_campaign=comngpro
   languages:
     - en
     - zh-Hans
@@ -76,6 +76,8 @@ faqs:
       {% endfor %}
     </div>
   </section>
+
+  {% include related-tools.html current='/apps/comng-pro/' %}
 
   <section class="detail-footer">
     <h2>Common serial tools, thoughtfully combined</h2>

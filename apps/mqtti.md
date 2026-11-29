@@ -10,7 +10,7 @@ software_application:
   name: MQTTi
   category: DeveloperApplication
   operating_system: Windows 10 version 1809 or later; Windows 11 (x64)
-  store_url: https://apps.microsoft.com/detail/9MW8721JW63G
+  store_url: https://apps.microsoft.com/detail/9MW8721JW63G?utm_source=xenkuo.github.io&utm_medium=software_page&utm_campaign=mqtti
   languages:
     - en
     - zh-Hans
@@ -78,6 +78,8 @@ faqs:
       {% endfor %}
     </div>
   </section>
+
+  {% include related-tools.html current='/apps/mqtti/' %}
 
   <section class="detail-footer">
     <h2>From connection to payload</h2>

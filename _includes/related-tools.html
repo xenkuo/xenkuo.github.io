@@ -1,0 +1,33 @@
+<section class="related-section" aria-label="More tools from Xenkuo Industry">
+  <h2>More from Xenkuo Industry</h2>
+  <div class="related-grid">
+    {% if page.url != '/apps/wifiman/' %}
+    <a class="related-card" href="{{ '/apps/wifiman/' | relative_url }}">
+      <strong>WiFi Man</strong>
+      <span>Wi-Fi 6 capture device</span>
+      <em>Explore →</em>
+    </a>
+    {% endif %}
+    {% if page.url != '/apps/wifimanner/' %}
+    <a class="related-card" href="{{ '/apps/wifimanner/' | relative_url }}">
+      <strong>Wi-Fi Manner</strong>
+      <span>Live capture and 802.11 analysis</span>
+      <em>Explore →</em>
+    </a>
+    {% endif %}
+    {% if page.url != '/apps/mqtti/' %}
+    <a class="related-card" href="{{ '/apps/mqtti/' | relative_url }}">
+      <strong>MQTTi</strong>
+      <span>MQTT 3.1.1 / 5.0 workbench</span>
+      <em>Explore →</em>
+    </a>
+    {% endif %}
+    {% if page.url != '/apps/comng-pro/' %}
+    <a class="related-card" href="{{ '/apps/comng-pro/' | relative_url }}">
+      <strong>comNG Pro</strong>
+      <span>Serial debugging and analysis</span>
+      <em>Explore →</em>
+    </a>
+    {% endif %}
+  </div>
+</section>

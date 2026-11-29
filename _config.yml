@@ -4,7 +4,7 @@
 title: Xenkuo Industry
 
 # Short description of your site
-description: "Windows tools for IoT and embedded developers: serial debugging, Wi-Fi analysis, and MQTT client software."
+description: "Wi-Fi 6 capture hardware and Windows tools for IoT and embedded developers: Wi-Fi analysis, MQTT client software, and serial debugging."
 
 # --- Local development options ---
 # If your website is hosted locally rather than on GitHub, then you need to uncomment the next two parameters to set the url and baseurl
@@ -20,9 +20,10 @@ description: "Windows tools for IoT and embedded developers: serial debugging, W
 
 # List of links in the navigation bar
 navbar-links:
-  Applications:
-    - MQTTi: "apps/mqtti"
+  Products:
+    - WiFi Man: "apps/wifiman"
     - Wi-Fi Manner: "apps/wifimanner"
+    - MQTTi: "apps/mqtti"
     - comNG Pro: "apps/comng-pro"
   About Me: "aboutme"
 
@@ -185,6 +186,7 @@ link-tags: true
 
 # Exclude these files from production site
 exclude:
+  - _archive
   - CHANGELOG.md
   - CNAME
   - Dockerfile
