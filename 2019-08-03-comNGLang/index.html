@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Beautiful Jekyll | MIT license | Copyright Dean Attali 2016 -->
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+
+  <title>comNG Introduction - Xenkuo Industry</title>
+
+  <meta name="author" content="Xen" />
+
+  <meta name="description" content="Wi-Fi 6 capture hardware and Windows tools for IoT and embedded developers: Wi-Fi analysis, MQTT client software, and serial debugging.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+
+  <link rel="alternate" type="application/rss+xml" title="Xenkuo Industry - Wi-Fi 6 capture hardware and Windows tools for IoT and embedded developers: Wi-Fi analysis, MQTT client software, and serial debugging." href="https://xenkuo.github.io/feed.xml" />
+
+  
+
+  
+
+  
+
+
+  
+    
+      
+  <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.6.0/css/font-awesome.min.css" />
+
+
+    
+  
+
+  
+    
+      <link rel="stylesheet" href="/css/bootstrap.min.css" />
+    
+      <link rel="stylesheet" href="/css/bootstrap-social.css" />
+    
+      <link rel="stylesheet" href="/css/main.css" />
+    
+  
+
+  
+
+  
+
+  
+
+  <link rel="stylesheet" href="/css/apps.css?v=21" />
+  <style>
+    html,
+    body,
+    .container[role="main"],
+    .container[role="main"] .row,
+    .main-content {
+      background: #090d14 !important;
+      color: #dfe6f3 !important;
+    }
+    body,
+    h1, h2, h3, h4, h5, h6,
+    .navbar-custom,
+    .navbar-custom .navbar-brand,
+    .navbar-custom .nav li a {
+      font-family: Inter, "Segoe UI Variable", "Segoe UI", Arial, sans-serif !important;
+    }
+  </style>
+
+  
+
+    <!-- Facebook OpenGraph tags -->
+  
+
+  
+
+  
+
+  
+
+  
+  <meta property="og:title" content="comNG Introduction" />
+  
+
+   
+  <meta property="og:description" content="Introduction comNGLang is a simple language defined by comNG, the purpose is to highlight log text without extra decorator chars. Thanks to monaco editor, it make this possible. Syntax We defined 10 tokens in comNGLang, each token has a regex to match certain character pattern and render this pattern with...">
+  
+
+  <meta property="og:site_name" content="Xenkuo Industry" />
+  <meta property="og:type" content="website" />
+
+  
+  <meta property="og:url" content="https://xenkuo.github.io/2019-08-03-comNGLang/" />
+  <link rel="canonical" href="https://xenkuo.github.io/2019-08-03-comNGLang/" />
+  
+
+  
+  <meta property="og:image" content="https://xenkuo.github.io/img/apps/comng-pro-dark-key.png" />
+  
+
+
+  <!-- Twitter summary cards -->
+  <meta name="twitter:card" content="summary" />
+  
+
+  
+  <meta name="twitter:title" content="comNG Introduction" />
+  
+
+  
+  <meta name="twitter:description" content="Introduction comNGLang is a simple language defined by comNG, the purpose is to highlight log text without extra decorator chars. Thanks to monaco editor, it make this possible. Syntax We defined 10 tokens in comNGLang, each token has a regex to match certain character pattern and render this pattern with...">
+  
+
+  
+  <meta name="twitter:image" content="https://xenkuo.github.io/img/apps/comng-pro-dark-key.png" />
+  
+
+  
+
+  
+
+</head>
+
+
+<body>
+
+  
+
+
+  <nav class="navbar navbar-default navbar-fixed-top navbar-custom">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#main-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button><a class="navbar-brand" href="https://xenkuo.github.io/">Xenkuo Industry</a></div>
+
+    <div class="collapse navbar-collapse" id="main-navbar">
+      <ul class="nav navbar-nav navbar-right">
+          <li class="navlinks-container">
+            <button class="navlinks-parent" type="button" aria-expanded="false" aria-haspopup="true">Products</button>
+            <div class="navlinks-children">
+              <a href="/apps/wifiman">WiFi Man</a>
+              <a href="/apps/wifimanner">Wi-Fi Manner</a>
+              <a href="/apps/mqtti">MQTTi</a>
+              <a href="/apps/comng-pro">comNG Pro</a>
+            </div>
+          </li>
+        
+          <li><a href="/aboutme">About Me</a></li></ul>
+    </div>
+
+	
+	<div class="avatar-container">
+	  <div class="avatar-img-border">
+	    <a href="https://xenkuo.github.io/">
+	      <img class="avatar-img" src="/img/apps/comng-pro-dark-key.png" />
+		</a>
+	  </div>
+	</div>
+	
+
+  </div>
+</nav>
+
+
+  <!-- TODO this file has become a mess, refactor it -->
+
+
+
+
+
+<header class="header-section ">
+
+<div class="intro-header no-img">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="page-heading">
+          <h1>comNG Introduction</h1>
+		  
+		  
+		  
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</header>
+
+
+
+
+
+<div class="container" role="main">
+    <div class="row">
+        <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+            <h2 id="introduction">Introduction</h2>
+
+<p>comNGLang is a simple language defined by comNG, the purpose is to highlight log text without extra decorator chars. Thanks to <a href="https://microsoft.github.io/monaco-editor/index.html">monaco</a> editor, it make this possible.</p>
+
+<h2 id="syntax">Syntax</h2>
+
+<p>We defined 10 tokens in comNGLang, each token has a regex to match certain character pattern and render this pattern with certain color. In following section, we will give out regex and description for each token.</p>
+
+<h3 id="regex">Regex</h3>
+
+<p>Have a look at these regex, it’s the most precise description of comNGLang syntax definition.</p>
+
+<figure class="highlight"><pre><code class="language-js" data-lang="js"><table class="rouge-table"><tbody><tr><td class="gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+</pre></td><td class="code"><pre><span class="p">[</span><span class="sr">/^</span><span class="se">\[?[</span><span class="sr">f|F</span><span class="se">][</span><span class="sr">a|a</span><span class="se">][</span><span class="sr">t|T</span><span class="se">][</span><span class="sr">a|a</span><span class="se">][</span><span class="sr">l|L</span><span class="se">]\]?\s</span><span class="sr">._/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">fatal</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/</span><span class="se">\s</span><span class="sr">+</span><span class="se">\[?[</span><span class="sr">f|F</span><span class="se">][</span><span class="sr">a|a</span><span class="se">][</span><span class="sr">t|T</span><span class="se">][</span><span class="sr">a|a</span><span class="se">][</span><span class="sr">l|L</span><span class="se">]\]?\s</span><span class="sr">+/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">fatal</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/^</span><span class="se">\[?</span><span class="sr">F</span><span class="se">\]?\s</span><span class="sr">._/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">fatal</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/</span><span class="se">\s</span><span class="sr">+</span><span class="se">\[?</span><span class="sr">F</span><span class="se">\]?\s</span><span class="sr">+/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">fatal</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/^</span><span class="se">\[?[</span><span class="sr">e|E</span><span class="se">][</span><span class="sr">r|r</span><span class="se">][</span><span class="sr">r|R</span><span class="se">][</span><span class="sr">o|o</span><span class="se">][</span><span class="sr">r|R</span><span class="se">]\]?\s</span><span class="sr">._/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">error</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/</span><span class="se">\s</span><span class="sr">+</span><span class="se">\[?[</span><span class="sr">e|E</span><span class="se">][</span><span class="sr">r|r</span><span class="se">][</span><span class="sr">r|R</span><span class="se">][</span><span class="sr">o|o</span><span class="se">][</span><span class="sr">r|R</span><span class="se">]\]?\s</span><span class="sr">+/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">error</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/^</span><span class="se">\[?</span><span class="sr">E</span><span class="se">\]?\s</span><span class="sr">._/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">error</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/</span><span class="se">\s</span><span class="sr">+</span><span class="se">\[?</span><span class="sr">E</span><span class="se">\]?\s</span><span class="sr">+/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">error</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/^</span><span class="se">\[?[</span><span class="sr">w|W</span><span class="se">][</span><span class="sr">a|a</span><span class="se">][</span><span class="sr">r|R</span><span class="se">][</span><span class="sr">n|n</span><span class="se">]\]?\s</span><span class="sr">._/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">warn</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/</span><span class="se">\s</span><span class="sr">+</span><span class="se">\[?[</span><span class="sr">w|W</span><span class="se">][</span><span class="sr">a|a</span><span class="se">][</span><span class="sr">r|R</span><span class="se">][</span><span class="sr">n|n</span><span class="se">]\]?\s</span><span class="sr">+/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">warn</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/^</span><span class="se">\[?</span><span class="sr">W</span><span class="se">\]?\s</span><span class="sr">._/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">warn</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/</span><span class="se">\s</span><span class="sr">+</span><span class="se">\[?</span><span class="sr">W</span><span class="se">\]?\s</span><span class="sr">+/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">warn</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/^</span><span class="se">\[?[</span><span class="sr">i|I</span><span class="se">][</span><span class="sr">n|n</span><span class="se">][</span><span class="sr">f|F</span><span class="se">][</span><span class="sr">o|o</span><span class="se">]\]?\s</span><span class="sr">._/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">info</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/</span><span class="se">\s</span><span class="sr">+</span><span class="se">\[?[</span><span class="sr">i|I</span><span class="se">][</span><span class="sr">n|n</span><span class="se">][</span><span class="sr">f|F</span><span class="se">][</span><span class="sr">o|o</span><span class="se">]\]?\s</span><span class="sr">+/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">info</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/^</span><span class="se">\[?</span><span class="sr">I</span><span class="se">\]?\s</span><span class="sr">._/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">info</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/</span><span class="se">\s</span><span class="sr">+</span><span class="se">\[?</span><span class="sr">I</span><span class="se">\]?\s</span><span class="sr">+/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">info</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/^</span><span class="se">\[?[</span><span class="sr">t|T</span><span class="se">][</span><span class="sr">r|r</span><span class="se">][</span><span class="sr">a|A</span><span class="se">][</span><span class="sr">c|c</span><span class="se">][</span><span class="sr">e|E</span><span class="se">]\]?\s</span><span class="sr">._/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">trace</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/</span><span class="se">\s</span><span class="sr">+</span><span class="se">\[?[</span><span class="sr">t|T</span><span class="se">][</span><span class="sr">r|r</span><span class="se">][</span><span class="sr">a|A</span><span class="se">][</span><span class="sr">c|c</span><span class="se">][</span><span class="sr">e|E</span><span class="se">]\]?\s</span><span class="sr">+/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">trace</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/^</span><span class="se">\[?</span><span class="sr">T</span><span class="se">\]?\s</span><span class="sr">._/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">trace</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/</span><span class="se">\s</span><span class="sr">+</span><span class="se">\[?</span><span class="sr">T</span><span class="se">\]?\s</span><span class="sr">+/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">trace</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/^</span><span class="se">\[?[</span><span class="sr">d|D</span><span class="se">][</span><span class="sr">e|e</span><span class="se">][</span><span class="sr">b|B</span><span class="se">][</span><span class="sr">u|u</span><span class="se">][</span><span class="sr">g|G</span><span class="se">]\]?\s</span><span class="sr">._/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">debug</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/</span><span class="se">\s</span><span class="sr">+</span><span class="se">\[?[</span><span class="sr">d|D</span><span class="se">][</span><span class="sr">e|e</span><span class="se">][</span><span class="sr">b|B</span><span class="se">][</span><span class="sr">u|u</span><span class="se">][</span><span class="sr">g|G</span><span class="se">]\]?\s</span><span class="sr">+/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">debug</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/^</span><span class="se">\[?</span><span class="sr">D</span><span class="se">\]?\s</span><span class="sr">._/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">debug</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/</span><span class="se">\s</span><span class="sr">+</span><span class="se">\[?</span><span class="sr">D</span><span class="se">\]?\s</span><span class="sr">+/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">debug</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/^</span><span class="se">\d{1,2}</span><span class="sr">:</span><span class="se">\d{2}</span><span class="sr">:</span><span class="se">\d{2}</span><span class="sr">:</span><span class="se">\d{1,3}\s</span><span class="sr">/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">timestamp</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span><span class="sr">/</span><span class="se">\d{1,4}(</span><span class="sr">-|</span><span class="se">\/</span><span class="sr">|</span><span class="se">\.</span><span class="sr">|:</span><span class="se">)\d{1,2}\1\d{1,4}</span><span class="sr">/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">time</span><span class="dl">'</span><span class="p">],</span>
+<span class="p">[</span>
+<span class="sr">/</span><span class="se">(</span><span class="sr">25</span><span class="se">[</span><span class="sr">0-5</span><span class="se">]</span><span class="sr">|2</span><span class="se">[</span><span class="sr">0-4</span><span class="se">]\d</span><span class="sr">|</span><span class="se">[</span><span class="sr">0-1</span><span class="se">]\d{2}</span><span class="sr">|</span><span class="se">[</span><span class="sr">1-9</span><span class="se">]?\d)\.(</span><span class="sr">25</span><span class="se">[</span><span class="sr">0-5</span><span class="se">]</span><span class="sr">|2</span><span class="se">[</span><span class="sr">0-4</span><span class="se">]\d</span><span class="sr">|</span><span class="se">[</span><span class="sr">0-1</span><span class="se">]\d{2}</span><span class="sr">|</span><span class="se">[</span><span class="sr">1-9</span><span class="se">]?\d)\.(</span><span class="sr">25</span><span class="se">[</span><span class="sr">0-5</span><span class="se">]</span><span class="sr">|2</span><span class="se">[</span><span class="sr">0-4</span><span class="se">]\d</span><span class="sr">|</span><span class="se">[</span><span class="sr">0-1</span><span class="se">]\d{2}</span><span class="sr">|</span><span class="se">[</span><span class="sr">1-9</span><span class="se">]?\d)\.(</span><span class="sr">25</span><span class="se">[</span><span class="sr">0-5</span><span class="se">]</span><span class="sr">|2</span><span class="se">[</span><span class="sr">0-4</span><span class="se">]\d</span><span class="sr">|</span><span class="se">[</span><span class="sr">0-1</span><span class="se">]\d{2}</span><span class="sr">|</span><span class="se">[</span><span class="sr">1-9</span><span class="se">]?\d)</span><span class="sr">/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">ip</span><span class="dl">'</span>
+<span class="p">],</span>
+<span class="p">[</span>
+<span class="sr">/</span><span class="se">[</span><span class="sr">0-9a-fA-F</span><span class="se">]{2}</span><span class="sr">:</span><span class="se">[</span><span class="sr">0-9a-fA-F</span><span class="se">]{2}</span><span class="sr">:</span><span class="se">[</span><span class="sr">0-9a-fA-F</span><span class="se">]{2}</span><span class="sr">:</span><span class="se">[</span><span class="sr">0-9a-fA-F</span><span class="se">]{2}</span><span class="sr">:</span><span class="se">[</span><span class="sr">0-9a-fA-F</span><span class="se">]{2}</span><span class="sr">:</span><span class="se">[</span><span class="sr">0-9a-fA-F</span><span class="se">]{2}</span><span class="sr">/</span><span class="p">,</span> <span class="dl">'</span><span class="s1">mac</span><span class="dl">'</span>
+<span class="p">]</span>
+</pre></td></tr></tbody></table></code></pre></figure>
+
+<h3 id="color-map">Color Map</h3>
+
+<figure class="highlight"><pre><code class="language-js" data-lang="js"><table class="rouge-table"><tbody><tr><td class="gutter gl"><pre class="lineno">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+</pre></td><td class="code"><pre><span class="p">{</span> <span class="nl">token</span><span class="p">:</span> <span class="dl">'</span><span class="s1">fatal</span><span class="dl">'</span><span class="p">,</span> <span class="nx">foreground</span><span class="p">:</span> <span class="dl">'</span><span class="s1">e91e63</span><span class="dl">'</span> <span class="p">},</span>
+<span class="p">{</span> <span class="na">token</span><span class="p">:</span> <span class="dl">'</span><span class="s1">error</span><span class="dl">'</span><span class="p">,</span> <span class="na">foreground</span><span class="p">:</span> <span class="dl">'</span><span class="s1">f44336</span><span class="dl">'</span> <span class="p">},</span>
+<span class="p">{</span> <span class="na">token</span><span class="p">:</span> <span class="dl">'</span><span class="s1">warn</span><span class="dl">'</span><span class="p">,</span> <span class="na">foreground</span><span class="p">:</span> <span class="dl">'</span><span class="s1">ff9800</span><span class="dl">'</span> <span class="p">},</span>
+<span class="p">{</span> <span class="na">token</span><span class="p">:</span> <span class="dl">'</span><span class="s1">info</span><span class="dl">'</span><span class="p">,</span> <span class="na">foreground</span><span class="p">:</span> <span class="dl">'</span><span class="s1">9e9e9e</span><span class="dl">'</span> <span class="p">},</span>
+<span class="p">{</span> <span class="na">token</span><span class="p">:</span> <span class="dl">'</span><span class="s1">trace</span><span class="dl">'</span><span class="p">,</span> <span class="na">foreground</span><span class="p">:</span> <span class="dl">'</span><span class="s1">607d8b</span><span class="dl">'</span> <span class="p">},</span>
+<span class="p">{</span> <span class="na">token</span><span class="p">:</span> <span class="dl">'</span><span class="s1">debug</span><span class="dl">'</span><span class="p">,</span> <span class="na">foreground</span><span class="p">:</span> <span class="dl">'</span><span class="s1">795548</span><span class="dl">'</span> <span class="p">},</span>
+<span class="p">{</span> <span class="na">token</span><span class="p">:</span> <span class="dl">'</span><span class="s1">timestamp</span><span class="dl">'</span><span class="p">,</span> <span class="na">foreground</span><span class="p">:</span> <span class="dl">'</span><span class="s1">009688</span><span class="dl">'</span> <span class="p">},</span>
+<span class="p">{</span> <span class="na">token</span><span class="p">:</span> <span class="dl">'</span><span class="s1">time</span><span class="dl">'</span><span class="p">,</span> <span class="na">foreground</span><span class="p">:</span> <span class="dl">'</span><span class="s1">2196f3</span><span class="dl">'</span> <span class="p">},</span>
+<span class="p">{</span> <span class="na">token</span><span class="p">:</span> <span class="dl">'</span><span class="s1">ip</span><span class="dl">'</span><span class="p">,</span> <span class="na">foreground</span><span class="p">:</span> <span class="dl">'</span><span class="s1">03a9f4</span><span class="dl">'</span> <span class="p">},</span>
+<span class="p">{</span> <span class="na">token</span><span class="p">:</span> <span class="dl">'</span><span class="s1">mac</span><span class="dl">'</span><span class="p">,</span> <span class="na">foreground</span><span class="p">:</span> <span class="dl">'</span><span class="s1">00bcd4</span><span class="dl">'</span> <span class="p">}</span>
+</pre></td></tr></tbody></table></code></pre></figure>
+
+<h3 id="fatal">Fatal</h3>
+
+<p>Start with <code class="language-plaintext highlighter-rouge">[fatal]</code>(case ignore, [] optional, end with at least 1 space) or <code class="language-plaintext highlighter-rouge">[F]</code>(case sensitive, [] optional, end with at least 1 space), the whole line will be rendered as fatal line.</p>
+
+<p>Single <code class="language-plaintext highlighter-rouge">[fatal]</code>(case ignore, [] optional, start/end with at least 1 space) or <code class="language-plaintext highlighter-rouge">[F]</code>(case sensitive, [] optional, start/end with at least 1 space), the word will be rendered as fatal word.</p>
+
+<h3 id="error">Error</h3>
+
+<p>Take same format as <code class="language-plaintext highlighter-rouge">Fatal</code> but with a different color.</p>
+
+<h3 id="warn">Warn</h3>
+
+<p>Take same format as <code class="language-plaintext highlighter-rouge">Fatal</code> but with a different color.</p>
+
+<h3 id="info">Info</h3>
+
+<p>Take same format as <code class="language-plaintext highlighter-rouge">Fatal</code> but with a different color.</p>
+
+<h3 id="trace">Trace</h3>
+
+<p>Take same format as <code class="language-plaintext highlighter-rouge">Fatal</code> but with a different color.</p>
+
+<h3 id="debug">Debug</h3>
+
+<p>Take same format as <code class="language-plaintext highlighter-rouge">Fatal</code> but with a different color.</p>
+
+<h3 id="timestamp">Timestamp</h3>
+
+<p>Timestamp is appended automatically by comNG if you enabled <code class="language-plaintext highlighter-rouge">Receive Timestamp</code> feature. It lies at the head of each line.</p>
+
+<h3 id="time">Time</h3>
+
+<p>Time is a ordinary text pattern like <code class="language-plaintext highlighter-rouge">2019-08-03</code> or <code class="language-plaintext highlighter-rouge">12:03:05</code> or <code class="language-plaintext highlighter-rouge">05-03-2014</code> etc. Supported separators include <code class="language-plaintext highlighter-rouge">-</code>, <code class="language-plaintext highlighter-rouge">/</code>, <code class="language-plaintext highlighter-rouge">.</code>, <code class="language-plaintext highlighter-rouge">:</code>.</p>
+
+<h3 id="ip-and-mac">IP and Mac</h3>
+
+<p>Just the standard IP and Mac string. Supported separators include <code class="language-plaintext highlighter-rouge">-</code>, <code class="language-plaintext highlighter-rouge">/</code>, <code class="language-plaintext highlighter-rouge">.</code>, <code class="language-plaintext highlighter-rouge">:</code>.</p>
+
+
+            
+            <!-- Check if any share-links are active -->
+
+
+
+
+<section id="social-share-section" style="margin-top: 30px; margin-bottom: 0px;">
+  <span class="sr-only">Share: </span>
+
+  
+  <!--- Share on Twitter -->
+  <a href="https://twitter.com/intent/tweet?text=comNG+Introduction&url=https%3A%2F%2Fxenkuo.github.io%2F2019-08-03-comNGLang%2F"
+    class="btn btn-social-icon btn-twitter" title="Share on Twitter"
+    style="border: 0px; border-radius: 17px 0px 17px 0px;">
+    <span class="fa fa-fw fa-twitter" aria-hidden="true"></span>
+    <span class="sr-only">Twitter</span>
+  </a>
+  
+
+  
+  <!--- Share on Facebook -->
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fxenkuo.github.io%2F2019-08-03-comNGLang%2F"
+    class="btn btn-social-icon btn-facebook" title="Share on Facebook"
+    style="border: 0px; border-radius: 17px 0px 17px 0px;">
+    <span class=" fa fa-fw fa-facebook" aria-hidden="true"></span>
+    <span class="sr-only">Facebook</span>
+  </a>
+  
+
+  
+  <!--- Share on LinkedIn -->
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fxenkuo.github.io%2F2019-08-03-comNGLang%2F"
+    class="btn btn-social-icon btn-linkedin" title="Share on LinkedIn"
+    style="border: 0px; border-radius: 17px 0px 17px 0px;">
+    <span class=" fa fa-fw fa-linkedin" aria-hidden="true"></span>
+    <span class="sr-only">LinkedIn</span>
+  </a>
+  
+
+</section>
+
+
+            
+
+        </div>
+    </div>
+</div>
+
+  <footer>
+  <div class="container beautiful-jekyll-footer">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <ul class="list-inline text-center footer-links"><li><a href="mailto:xenkuo@163.com" title="Email me"><span class="fa-stack fa-lg" aria-hidden="true">
+                    <i class="fa fa-circle fa-stack-2x"></i>
+                    <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
+                  </span>
+                  <span class="sr-only">Email me</span>
+                </a>
+          </li><li><a href="https://github.com/xenkuo" title="GitHub"><span class="fa-stack fa-lg" aria-hidden="true">
+                    <i class="fa fa-circle fa-stack-2x"></i>
+                    <i class="fa fa-github fa-stack-1x fa-inverse"></i>
+                  </span>
+                  <span class="sr-only">GitHub</span>
+                </a>
+          </li></ul>
+        <p class="copyright text-muted">
+          Xen
+          &nbsp;&bull;&nbsp;
+          2026
+
+          
+          &nbsp;&bull;&nbsp;
+          <a href="https://xenkuo.github.io/">xenkuo.github.io</a>
+          
+
+          
+        </p>
+        <!-- Please don't remove this, keep my open source work credited :) -->
+        <p class="theme-by text-muted">
+          Theme by
+          <a href="https://deanattali.com/beautiful-jekyll/">beautiful-jekyll</a>
+        </p>
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+  
+
+
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script>
+      	if (typeof jQuery == 'undefined') {
+          document.write('<script src="/js/jquery-1.11.2.min.js"></scr' + 'ipt>');
+      	}
+      </script>
+    
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script src="/js/bootstrap.min.js"></script>
+    
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script src="/js/main.js"></script>
+    
+  
+
+
+
+
+
+
+
+</body>
+
+</html>

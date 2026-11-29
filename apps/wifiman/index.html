@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Beautiful Jekyll | MIT license | Copyright Dean Attali 2016 -->
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+
+  <title>WiFi Man - Xenkuo Industry</title>
+
+  <meta name="author" content="Xen" />
+
+  <meta name="description" content="WiFi Man is a Wi-Fi 6 capture device for 802.11 protocol development. Plug one cable, discover it automatically in Wi-Fi Manner, capture live traffic, and analyze it offline with Wireshark.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+
+  <link rel="alternate" type="application/rss+xml" title="Xenkuo Industry - Wi-Fi 6 capture hardware and Windows tools for IoT and embedded developers: Wi-Fi analysis, MQTT client software, and serial debugging." href="https://xenkuo.github.io/feed.xml" />
+
+  
+
+  
+
+  
+
+
+  
+    
+      
+  <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.6.0/css/font-awesome.min.css" />
+
+
+    
+  
+
+  
+    
+      <link rel="stylesheet" href="/css/bootstrap.min.css" />
+    
+      <link rel="stylesheet" href="/css/bootstrap-social.css" />
+    
+      <link rel="stylesheet" href="/css/main.css" />
+    
+  
+
+  
+
+  
+
+  
+
+  <link rel="stylesheet" href="/css/apps.css?v=21" />
+  <style>
+    html,
+    body,
+    .container[role="main"],
+    .container[role="main"] .row,
+    .main-content {
+      background: #090d14 !important;
+      color: #dfe6f3 !important;
+    }
+    body,
+    h1, h2, h3, h4, h5, h6,
+    .navbar-custom,
+    .navbar-custom .navbar-brand,
+    .navbar-custom .nav li a {
+      font-family: Inter, "Segoe UI Variable", "Segoe UI", Arial, sans-serif !important;
+    }
+  </style>
+
+  
+
+    <!-- Facebook OpenGraph tags -->
+  
+
+  
+
+  
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      
+      {
+        "@type": "Question",
+        "name": "What is WiFi Man used for?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "WiFi Man is a dedicated Wi-Fi 6 capture device for 802.11 protocol development, wireless security auditing, network troubleshooting, and ESP32 / IoT device debugging. It captures monitor-mode frames with Radiotap headers and noise-floor data, then hands them to Wireshark or Wi-Fi Manner for analysis."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Do I need to install any driver or special software?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. WiFi Man exposes a capture interface over the network. Connect its 2.5G port to your PC with the included cable and capture remotely through SSH with Wireshark, or let Wi-Fi Manner discover the device and start a live session automatically. Windows, macOS, and Linux are supported through SSH."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "How does it work with Wi-Fi Manner?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Wi-Fi Manner discovers WiFi Man on the local network, connects to it, and shows live capture and visualization in real time. Recorded captures can be reopened offline for pcapng analysis, protocol timeline reconstruction, and per-device connection state tracking."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "What is free and what needs the unlock?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Live Wi-Fi scanning, device discovery, device connection, and live capture visualization are unrestricted in Wi-Fi Manner. The protocol timeline and offline pcapng frame analysis have packet / connection limits until the full-feature unlock is activated. Details are shown on the shop listing."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Does it capture Wi-Fi 6 and 6 GHz?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "WiFi Man is a Wi-Fi 6 dual-band device covering 2.4 GHz and 5 GHz with 2x2 antennas. It does not include a 6 GHz radio."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Can I use it without Wi-Fi Manner?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. WiFi Man works with any packet analyzer that supports SSH remote capture, including Wireshark. Wi-Fi Manner adds automatic discovery, live visualization, and an offline analysis workflow."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "What is in the box?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The capture unit, a USB-C 5V/3A power cable, and a Cat6 Ethernet cable. The device is pre-flashed and comes on an acrylic desktop stand."
+        }
+      }
+      
+    ]
+  }
+  </script>
+  
+
+  
+  <meta property="og:title" content="WiFi Man Wi-Fi 6 Capture Device | Xenkuo Industry" />
+  
+
+   
+  <meta property="og:description" content="WiFi Man is a Wi-Fi 6 capture device for 802.11 protocol development. Plug one cable, discover it automatically in Wi-Fi Manner, capture live traffic, and analyze it offline with Wireshark.">
+  
+
+  <meta property="og:site_name" content="Xenkuo Industry" />
+  <meta property="og:type" content="website" />
+
+  
+  <meta property="og:url" content="https://xenkuo.github.io/apps/wifiman/" />
+  <link rel="canonical" href="https://xenkuo.github.io/apps/wifiman/" />
+  
+
+  
+  <meta property="og:image" content="https://xenkuo.github.io/img/apps/wifiman-hero.png" />
+  
+  <meta property="og:image:alt" content="WiFi Man Wi-Fi 6 capture device" />
+  
+  
+
+
+  <!-- Twitter summary cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  
+
+  
+  <meta name="twitter:title" content="WiFi Man Wi-Fi 6 Capture Device | Xenkuo Industry" />
+  
+
+  
+  <meta name="twitter:description" content="WiFi Man is a Wi-Fi 6 capture device for 802.11 protocol development. Plug one cable, discover it automatically in Wi-Fi Manner, capture live traffic, and analyze it offline with Wireshark.">
+  
+
+  
+  <meta name="twitter:image" content="https://xenkuo.github.io/img/apps/wifiman-hero.png" />
+  
+  <meta name="twitter:image:alt" content="WiFi Man Wi-Fi 6 capture device" />
+  
+  
+
+  
+
+  
+
+</head>
+
+
+<body class="industry-page">
+
+  
+
+
+  <nav class="navbar navbar-default navbar-fixed-top navbar-custom">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#main-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button><a class="navbar-brand" href="https://xenkuo.github.io/">Xenkuo Industry</a></div>
+
+    <div class="collapse navbar-collapse" id="main-navbar">
+      <ul class="nav navbar-nav navbar-right">
+          <li class="navlinks-container">
+            <button class="navlinks-parent" type="button" aria-expanded="false" aria-haspopup="true">Products</button>
+            <div class="navlinks-children">
+              <a href="/apps/wifiman">WiFi Man</a>
+              <a href="/apps/wifimanner">Wi-Fi Manner</a>
+              <a href="/apps/mqtti">MQTTi</a>
+              <a href="/apps/comng-pro">comNG Pro</a>
+            </div>
+          </li>
+        
+          <li><a href="/aboutme">About Me</a></li></ul>
+    </div>
+
+	
+	<div class="avatar-container">
+	  <div class="avatar-img-border">
+	    <a href="https://xenkuo.github.io/">
+	      <img class="avatar-img" src="/img/apps/comng-pro-dark-key.png" />
+		</a>
+	  </div>
+	</div>
+	
+
+  </div>
+</nav>
+
+
+  <!-- TODO this file has become a mess, refactor it -->
+
+
+
+
+
+<header class="header-section ">
+
+<div class="intro-header no-img">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="page-heading">
+          <h1>WiFi Man</h1>
+		  
+		    
+            <hr class="small">
+            <span class="page-subheading">WiFi Man is a Wi-Fi 6 capture device for 802.11 protocol development. Plug one cable, discover it automatically in Wi-Fi Manner, capture live traffic, and analyze it offline with Wireshark.</span>
+			
+		  
+		  
+		  
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</header>
+
+
+
+
+
+<div class="container" role="main">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+      <main class="detail-page">
+  <section class="detail-hero">
+    <div>
+      <p class="eyebrow">WiFi Man · Wi-Fi 6 capture device · 802.11 protocol analysis</p>
+      <h1>Capture the air,<br />not the guesswork.</h1>
+      <p>A dedicated Wi-Fi 6 capture device with monitor mode, Radiotap headers, and noise-floor data. Connect one cable and capture reliably for protocol development, wireless troubleshooting, and ESP32 debugging.</p>
+      <a class="store-button buy-button" href="https://item.taobao.com/item.htm?id=1064811923597" target="_blank" rel="noopener noreferrer">View on Taobao <span aria-hidden="true">↗</span></a>
+      <p class="buy-note">Hardware + Wi-Fi Manner bundle under ¥1,000. Final price is shown on the shop listing.</p>
+    </div>
+    <img src="/img/apps/wifiman-hero.png" alt="WiFi Man Wi-Fi 6 capture device" />
+  </section>
+
+  <section class="feature-section">
+    <h2>From cable to answer</h2>
+    <div class="feature-grid">
+      <div><strong>1. Connect</strong><p>Plug the 2.5G port into your PC and power the device over USB-C. No driver installation.</p></div>
+      <div><strong>2. Discover</strong><p>Wi-Fi Manner finds WiFi Man on the local network and connects automatically.</p></div>
+      <div><strong>3. Capture</strong><p>Start a live monitor-mode session with Radiotap and noise-floor data, or capture from Wireshark over SSH.</p></div>
+      <div><strong>4. Analyze</strong><p>Reopen the pcapng offline, rebuild the connection timeline, and identify the exact failure point.</p></div>
+    </div>
+  </section>
+
+  <section class="gallery-grid">
+    <figure><img src="/img/apps/wifiman-connection.png" alt="WiFi Man connection diagram" /><figcaption>Connection and capture flow</figcaption></figure>
+    <figure><img src="/img/apps/wifiman-comparison.png" alt="WiFi Man compared with dedicated capture devices" /><figcaption>Hardware comparison</figcaption></figure>
+  </section>
+
+  <section class="feature-section">
+    <h2>Built for protocol work</h2>
+    <div class="feature-grid">
+      <div><strong>Wi-Fi 6 dual-band</strong><p>2.4 GHz and 5 GHz, 2x2 antennas on a MediaTek MT7981B dual-core 1.3 GHz platform.</p></div>
+      <div><strong>Clean capture data</strong><p>Monitor mode with Radiotap headers, noise-floor values, and complete 802.11 metadata.</p></div>
+      <div><strong>Wireshark native</strong><p>SSH remote capture works with the analyzer you already know. Windows, macOS, and Linux.</p></div>
+      <div><strong>Focused hardware</strong><p>The USB 3.0 host port is reserved for firmware, avoiding 2.4 GHz interference from external storage.</p></div>
+    </div>
+  </section>
+
+  <section class="gallery-grid">
+    <figure><img src="/img/apps/wifiman-features.png" alt="WiFi Man feature overview" /><figcaption>Capture features</figcaption></figure>
+    <figure><img src="/img/apps/wifiman-specs.png" alt="WiFi Man technical specifications" /><figcaption>Technical specifications</figcaption></figure>
+  </section>
+
+  <section class="tier-section">
+    <h2>Free where it matters</h2>
+    <p class="tier-intro">Wi-Fi Manner keeps the full capture workflow open. The unlock applies only to deep offline analysis.</p>
+    <div class="tier-grid">
+      <div class="tier-card">
+        <h3>No unlock required</h3>
+        <ul>
+          <li>Live Wi-Fi scanning</li>
+          <li>WiFi Man device discovery</li>
+          <li>Device connection and control</li>
+          <li>Live capture visualization</li>
+        </ul>
+      </div>
+      <div class="tier-card tier-card--unlock">
+        <h3>Full-feature unlock</h3>
+        <ul>
+          <li>Unlimited protocol timeline</li>
+          <li>Unlimited offline pcapng parsing</li>
+          <li>Per-device connection state tracking</li>
+          <li>Large capture file analysis</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section">
+    <h2>Frequently asked questions</h2>
+    <div class="faq-list">
+      
+      <details>
+        <summary>What is WiFi Man used for?</summary>
+        <p>WiFi Man is a dedicated Wi-Fi 6 capture device for 802.11 protocol development, wireless security auditing, network troubleshooting, and ESP32 / IoT device debugging. It captures monitor-mode frames with Radiotap headers and noise-floor data, then hands them to Wireshark or Wi-Fi Manner for analysis.</p>
+      </details>
+      
+      <details>
+        <summary>Do I need to install any driver or special software?</summary>
+        <p>No. WiFi Man exposes a capture interface over the network. Connect its 2.5G port to your PC with the included cable and capture remotely through SSH with Wireshark, or let Wi-Fi Manner discover the device and start a live session automatically. Windows, macOS, and Linux are supported through SSH.</p>
+      </details>
+      
+      <details>
+        <summary>How does it work with Wi-Fi Manner?</summary>
+        <p>Wi-Fi Manner discovers WiFi Man on the local network, connects to it, and shows live capture and visualization in real time. Recorded captures can be reopened offline for pcapng analysis, protocol timeline reconstruction, and per-device connection state tracking.</p>
+      </details>
+      
+      <details>
+        <summary>What is free and what needs the unlock?</summary>
+        <p>Live Wi-Fi scanning, device discovery, device connection, and live capture visualization are unrestricted in Wi-Fi Manner. The protocol timeline and offline pcapng frame analysis have packet / connection limits until the full-feature unlock is activated. Details are shown on the shop listing.</p>
+      </details>
+      
+      <details>
+        <summary>Does it capture Wi-Fi 6 and 6 GHz?</summary>
+        <p>WiFi Man is a Wi-Fi 6 dual-band device covering 2.4 GHz and 5 GHz with 2x2 antennas. It does not include a 6 GHz radio.</p>
+      </details>
+      
+      <details>
+        <summary>Can I use it without Wi-Fi Manner?</summary>
+        <p>Yes. WiFi Man works with any packet analyzer that supports SSH remote capture, including Wireshark. Wi-Fi Manner adds automatic discovery, live visualization, and an offline analysis workflow.</p>
+      </details>
+      
+      <details>
+        <summary>What is in the box?</summary>
+        <p>The capture unit, a USB-C 5V/3A power cable, and a Cat6 Ethernet cable. The device is pre-flashed and comes on an acrylic desktop stand.</p>
+      </details>
+      
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="More tools from Xenkuo Industry">
+  <h2>More from Xenkuo Industry</h2>
+  <div class="related-grid">
+    
+    
+    <a class="related-card" href="/apps/wifimanner/">
+      <strong>Wi-Fi Manner</strong>
+      <span>Live capture and 802.11 analysis</span>
+      <em>Explore →</em>
+    </a>
+    
+    
+    <a class="related-card" href="/apps/mqtti/">
+      <strong>MQTTi</strong>
+      <span>MQTT 3.1.1 / 5.0 workbench</span>
+      <em>Explore →</em>
+    </a>
+    
+    
+    <a class="related-card" href="/apps/comng-pro/">
+      <strong>comNG Pro</strong>
+      <span>Serial debugging and analysis</span>
+      <em>Explore →</em>
+    </a>
+    
+  </div>
+</section>
+
+
+  <section class="detail-footer">
+    <h2>A capture device with a complete workflow</h2>
+    <p>Use WiFi Man with Wireshark for a familiar capture workflow, or pair it with Wi-Fi Manner for automatic discovery, live visualization, and offline protocol analysis in one place.</p>
+    <a class="store-button" href="https://xenkuo.github.io/apps/wifimanner/">Explore Wi-Fi Manner <span aria-hidden="true">→</span></a>
+  </section>
+</main>
+
+
+      
+    </div>
+
+
+  </div>
+
+
+
+</div>
+
+  <footer>
+  <div class="container beautiful-jekyll-footer">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <ul class="list-inline text-center footer-links"><li><a href="mailto:xenkuo@163.com" title="Email me"><span class="fa-stack fa-lg" aria-hidden="true">
+                    <i class="fa fa-circle fa-stack-2x"></i>
+                    <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
+                  </span>
+                  <span class="sr-only">Email me</span>
+                </a>
+          </li><li><a href="https://github.com/xenkuo" title="GitHub"><span class="fa-stack fa-lg" aria-hidden="true">
+                    <i class="fa fa-circle fa-stack-2x"></i>
+                    <i class="fa fa-github fa-stack-1x fa-inverse"></i>
+                  </span>
+                  <span class="sr-only">GitHub</span>
+                </a>
+          </li></ul>
+        <p class="copyright text-muted">
+          Xen
+          &nbsp;&bull;&nbsp;
+          2026
+
+          
+          &nbsp;&bull;&nbsp;
+          <a href="https://xenkuo.github.io/">xenkuo.github.io</a>
+          
+
+          
+        </p>
+        <!-- Please don't remove this, keep my open source work credited :) -->
+        <p class="theme-by text-muted">
+          Theme by
+          <a href="https://deanattali.com/beautiful-jekyll/">beautiful-jekyll</a>
+        </p>
+        
+        <p class="text-muted" style="font-size:11px;margin-top:8px;">
+          Interface review based on
+          <a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">unslop</a>
+          by Damir Sokolovsky, CC BY 4.0
+        </p>
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+  
+
+
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script>
+      	if (typeof jQuery == 'undefined') {
+          document.write('<script src="/js/jquery-1.11.2.min.js"></scr' + 'ipt>');
+      	}
+      </script>
+    
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script src="/js/bootstrap.min.js"></script>
+    
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script src="/js/main.js"></script>
+    
+  
+
+
+
+
+
+
+
+</body>
+
+</html>

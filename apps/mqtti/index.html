@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Beautiful Jekyll | MIT license | Copyright Dean Attali 2016 -->
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+
+  <title>MQTTi - Xenkuo Industry</title>
+
+  <meta name="author" content="Xen" />
+
+  <meta name="description" content="MQTTi is a Windows MQTT 3.1.1/5.0 client for IoT developers with multi-broker sessions, TLS, searchable timeline, split view, and JSON, HEX, Base64, or CBOR payloads.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+
+  <link rel="alternate" type="application/rss+xml" title="Xenkuo Industry - Wi-Fi 6 capture hardware and Windows tools for IoT and embedded developers: Wi-Fi analysis, MQTT client software, and serial debugging." href="https://xenkuo.github.io/feed.xml" />
+
+  
+
+  
+
+  
+
+
+  
+    
+      
+  <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.6.0/css/font-awesome.min.css" />
+
+
+    
+  
+
+  
+    
+      <link rel="stylesheet" href="/css/bootstrap.min.css" />
+    
+      <link rel="stylesheet" href="/css/bootstrap-social.css" />
+    
+      <link rel="stylesheet" href="/css/main.css" />
+    
+  
+
+  
+
+  
+
+  
+
+  <link rel="stylesheet" href="/css/apps.css?v=21" />
+  <style>
+    html,
+    body,
+    .container[role="main"],
+    .container[role="main"] .row,
+    .main-content {
+      background: #090d14 !important;
+      color: #dfe6f3 !important;
+    }
+    body,
+    h1, h2, h3, h4, h5, h6,
+    .navbar-custom,
+    .navbar-custom .navbar-brand,
+    .navbar-custom .nav li a {
+      font-family: Inter, "Segoe UI Variable", "Segoe UI", Arial, sans-serif !important;
+    }
+  </style>
+
+  
+
+    <!-- Facebook OpenGraph tags -->
+  
+
+  
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MQTTi",
+    "description": "MQTTi is a Windows MQTT 3.1.1/5.0 client for IoT developers with multi-broker sessions, TLS, searchable timeline, split view, and JSON, HEX, Base64, or CBOR payloads.",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Windows 10 version 1809 or later; Windows 11 (x64)",
+    "image": "https://xenkuo.github.io/img/apps/dark-session.png",
+    "screenshot": ["https://xenkuo.github.io/img/apps/dark-session.png","https://xenkuo.github.io/img/apps/dark-connections.png","https://xenkuo.github.io/img/apps/connection-editor.png"],
+    "url": "https://xenkuo.github.io/apps/mqtti/",
+    "downloadUrl": "https://apps.microsoft.com/detail/9MW8721JW63G?utm_source=xenkuo.github.io&utm_medium=software_page&utm_campaign=mqtti",
+    "isAccessibleForFree": true,
+    "featureList": ["MQTT 3.1.1 and MQTT 5.0 over TCP or TLS","Multiple simultaneous broker sessions with side-by-side split view","Searchable and editable message timeline with copy and export","JSON, HEX, plain text, Base64, and CBOR payloads","QoS 0, 1, and 2, retained messages, and publish favorites","Local settings and DPAPI-encrypted saved passwords"],
+    
+    "inLanguage": ["en","zh-Hans"],
+    
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://xenkuo.github.io/#organization"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://apps.microsoft.com/detail/9MW8721JW63G?utm_source=xenkuo.github.io&utm_medium=software_page&utm_campaign=mqtti"
+    }
+  }
+  </script>
+  
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      
+      {
+        "@type": "Question",
+        "name": "Which MQTT versions and transports does MQTTi support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "MQTTi supports MQTT 3.1.1 and MQTT 5.0 over TCP or TLS, with QoS 0, 1, and 2."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Which payload formats can I publish and inspect?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "MQTTi supports JSON, HEX, plain text, Base64, and CBOR payloads."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Can I work with multiple brokers at once?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. MQTTi keeps independent sessions for multiple broker connections and can show two sessions side by side."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Does MQTTi upload usage data?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. MQTTi has no telemetry or analytics and does not upload usage data. Broker connections are initiated by the user; connection profiles and settings are stored locally."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Is MQTTi free to download?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. MQTTi is free to download, with an optional Microsoft Store Supporter add-on."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Which Windows versions are supported?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Microsoft Store listing supports x64 devices running Windows 10 version 1809 or later, and Windows 11."
+        }
+      }
+      
+    ]
+  }
+  </script>
+  
+
+  
+  <meta property="og:title" content="MQTTi for Windows | Xenkuo Industry" />
+  
+
+   
+  <meta property="og:description" content="MQTTi is a Windows MQTT 3.1.1/5.0 client for IoT developers with multi-broker sessions, TLS, searchable timeline, split view, and JSON, HEX, Base64, or CBOR payloads.">
+  
+
+  <meta property="og:site_name" content="Xenkuo Industry" />
+  <meta property="og:type" content="website" />
+
+  
+  <meta property="og:url" content="https://xenkuo.github.io/apps/mqtti/" />
+  <link rel="canonical" href="https://xenkuo.github.io/apps/mqtti/" />
+  
+
+  
+  <meta property="og:image" content="https://xenkuo.github.io/img/apps/dark-session.png" />
+  
+  <meta property="og:image:alt" content="MQTTi Windows MQTT client with a searchable message timeline" />
+  
+  
+
+
+  <!-- Twitter summary cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  
+
+  
+  <meta name="twitter:title" content="MQTTi for Windows | Xenkuo Industry" />
+  
+
+  
+  <meta name="twitter:description" content="MQTTi is a Windows MQTT 3.1.1/5.0 client for IoT developers with multi-broker sessions, TLS, searchable timeline, split view, and JSON, HEX, Base64, or CBOR payloads.">
+  
+
+  
+  <meta name="twitter:image" content="https://xenkuo.github.io/img/apps/dark-session.png" />
+  
+  <meta name="twitter:image:alt" content="MQTTi Windows MQTT client with a searchable message timeline" />
+  
+  
+
+  
+
+  
+
+</head>
+
+
+<body class="industry-page">
+
+  
+
+
+  <nav class="navbar navbar-default navbar-fixed-top navbar-custom">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#main-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button><a class="navbar-brand" href="https://xenkuo.github.io/">Xenkuo Industry</a></div>
+
+    <div class="collapse navbar-collapse" id="main-navbar">
+      <ul class="nav navbar-nav navbar-right">
+          <li class="navlinks-container">
+            <button class="navlinks-parent" type="button" aria-expanded="false" aria-haspopup="true">Products</button>
+            <div class="navlinks-children">
+              <a href="/apps/wifiman">WiFi Man</a>
+              <a href="/apps/wifimanner">Wi-Fi Manner</a>
+              <a href="/apps/mqtti">MQTTi</a>
+              <a href="/apps/comng-pro">comNG Pro</a>
+            </div>
+          </li>
+        
+          <li><a href="/aboutme">About Me</a></li></ul>
+    </div>
+
+	
+	<div class="avatar-container">
+	  <div class="avatar-img-border">
+	    <a href="https://xenkuo.github.io/">
+	      <img class="avatar-img" src="/img/apps/comng-pro-dark-key.png" />
+		</a>
+	  </div>
+	</div>
+	
+
+  </div>
+</nav>
+
+
+  <!-- TODO this file has become a mess, refactor it -->
+
+
+
+
+
+<header class="header-section ">
+
+<div class="intro-header no-img">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="page-heading">
+          <h1>MQTTi</h1>
+		  
+		    
+            <hr class="small">
+            <span class="page-subheading">MQTTi is a Windows MQTT 3.1.1/5.0 client for IoT developers with multi-broker sessions, TLS, searchable timeline, split view, and JSON, HEX, Base64, or CBOR payloads.</span>
+			
+		  
+		  
+		  
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</header>
+
+
+
+
+
+<div class="container" role="main">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+      <main class="detail-page">
+  <section class="detail-hero">
+    <div>
+      <p class="eyebrow">MQTTi · MQTT 3.1.1 &amp; 5.0 · IoT development · Windows</p>
+      <h1>Every MQTT session,<br />one clear timeline.</h1>
+      <p>Debug device messages, MQTT integrations, and IoT telemetry with a
+      purpose-built code-editor timeline.</p>
+      <a class="store-button" href="https://apps.microsoft.com/detail/9MW8721JW63G?utm_source=xenkuo.github.io&amp;utm_medium=software_page&amp;utm_campaign=mqtti" target="_blank" rel="noopener noreferrer">Get it from Microsoft Store <span aria-hidden="true">↗</span></a>
+    </div>
+    <img src="/img/apps/dark-session.png" alt="MQTTi session timeline" />
+  </section>
+
+  <section class="feature-section">
+    <h2>Built for active MQTT work</h2>
+    <div class="feature-grid">
+      <div><strong>Multi-session</strong><p>Keep several broker connections visible and switch between live sessions.</p></div>
+      <div><strong>Readable timeline</strong><p>Searchable, selectable, editable traffic with JSON highlighting and copy/export.</p></div>
+      <div><strong>Flexible payloads</strong><p>JSON, plain text, HEX, Base64, and CBOR sending and receiving.</p></div>
+      <div><strong>Secure by design</strong><p>MQTT 5 properties, TLS, QoS, retained messages, and DPAPI-protected credentials.</p></div>
+    </div>
+  </section>
+
+  <section class="gallery-grid">
+    <figure><img src="/img/apps/mqtti-overview.png" alt="MQTTi dual-view session overview" /><figcaption>Dual-session view</figcaption></figure>
+    <figure><img src="/img/apps/light-session.png" alt="MQTTi in light mode" /><figcaption>Light interface</figcaption></figure>
+  </section>
+
+  <section class="faq-section">
+    <h2>Frequently asked questions</h2>
+    <div class="faq-list">
+      
+      <details>
+        <summary>Which MQTT versions and transports does MQTTi support?</summary>
+        <p>MQTTi supports MQTT 3.1.1 and MQTT 5.0 over TCP or TLS, with QoS 0, 1, and 2.</p>
+      </details>
+      
+      <details>
+        <summary>Which payload formats can I publish and inspect?</summary>
+        <p>MQTTi supports JSON, HEX, plain text, Base64, and CBOR payloads.</p>
+      </details>
+      
+      <details>
+        <summary>Can I work with multiple brokers at once?</summary>
+        <p>Yes. MQTTi keeps independent sessions for multiple broker connections and can show two sessions side by side.</p>
+      </details>
+      
+      <details>
+        <summary>Does MQTTi upload usage data?</summary>
+        <p>No. MQTTi has no telemetry or analytics and does not upload usage data. Broker connections are initiated by the user; connection profiles and settings are stored locally.</p>
+      </details>
+      
+      <details>
+        <summary>Is MQTTi free to download?</summary>
+        <p>Yes. MQTTi is free to download, with an optional Microsoft Store Supporter add-on.</p>
+      </details>
+      
+      <details>
+        <summary>Which Windows versions are supported?</summary>
+        <p>The Microsoft Store listing supports x64 devices running Windows 10 version 1809 or later, and Windows 11.</p>
+      </details>
+      
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="More tools from Xenkuo Industry">
+  <h2>More from Xenkuo Industry</h2>
+  <div class="related-grid">
+    
+    <a class="related-card" href="/apps/wifiman/">
+      <strong>WiFi Man</strong>
+      <span>Wi-Fi 6 capture device</span>
+      <em>Explore →</em>
+    </a>
+    
+    
+    <a class="related-card" href="/apps/wifimanner/">
+      <strong>Wi-Fi Manner</strong>
+      <span>Live capture and 802.11 analysis</span>
+      <em>Explore →</em>
+    </a>
+    
+    
+    
+    <a class="related-card" href="/apps/comng-pro/">
+      <strong>comNG Pro</strong>
+      <span>Serial debugging and analysis</span>
+      <em>Explore →</em>
+    </a>
+    
+  </div>
+</section>
+
+
+  <section class="detail-footer">
+    <h2>From connection to payload</h2>
+    <p>Manage subscriptions, save publish favorites, split two sessions side by side,
+    and move between English and Simplified Chinese interfaces.</p>
+  </section>
+</main>
+
+
+      
+    </div>
+
+
+  </div>
+
+
+
+</div>
+
+  <footer>
+  <div class="container beautiful-jekyll-footer">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <ul class="list-inline text-center footer-links"><li><a href="mailto:xenkuo@163.com" title="Email me"><span class="fa-stack fa-lg" aria-hidden="true">
+                    <i class="fa fa-circle fa-stack-2x"></i>
+                    <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
+                  </span>
+                  <span class="sr-only">Email me</span>
+                </a>
+          </li><li><a href="https://github.com/xenkuo" title="GitHub"><span class="fa-stack fa-lg" aria-hidden="true">
+                    <i class="fa fa-circle fa-stack-2x"></i>
+                    <i class="fa fa-github fa-stack-1x fa-inverse"></i>
+                  </span>
+                  <span class="sr-only">GitHub</span>
+                </a>
+          </li></ul>
+        <p class="copyright text-muted">
+          Xen
+          &nbsp;&bull;&nbsp;
+          2026
+
+          
+          &nbsp;&bull;&nbsp;
+          <a href="https://xenkuo.github.io/">xenkuo.github.io</a>
+          
+
+          
+        </p>
+        <!-- Please don't remove this, keep my open source work credited :) -->
+        <p class="theme-by text-muted">
+          Theme by
+          <a href="https://deanattali.com/beautiful-jekyll/">beautiful-jekyll</a>
+        </p>
+        
+        <p class="text-muted" style="font-size:11px;margin-top:8px;">
+          Interface review based on
+          <a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">unslop</a>
+          by Damir Sokolovsky, CC BY 4.0
+        </p>
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+  
+
+
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script>
+      	if (typeof jQuery == 'undefined') {
+          document.write('<script src="/js/jquery-1.11.2.min.js"></scr' + 'ipt>');
+      	}
+      </script>
+    
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script src="/js/bootstrap.min.js"></script>
+    
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script src="/js/main.js"></script>
+    
+  
+
+
+
+
+
+
+
+</body>
+
+</html>

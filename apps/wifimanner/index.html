@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Beautiful Jekyll | MIT license | Copyright Dean Attali 2016 -->
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+
+  <title>Wi-Fi Manner - Xenkuo Industry</title>
+
+  <meta name="author" content="Xen" />
+
+  <meta name="description" content="Wi-Fi Manner is a Windows workbench for WiFi Man capture devices. Discover and connect the device, visualize live Wi-Fi traffic, and analyze pcapng files offline with a protocol timeline and per-device connection states.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+
+  <link rel="alternate" type="application/rss+xml" title="Xenkuo Industry - Wi-Fi 6 capture hardware and Windows tools for IoT and embedded developers: Wi-Fi analysis, MQTT client software, and serial debugging." href="https://xenkuo.github.io/feed.xml" />
+
+  
+
+  
+
+  
+
+
+  
+    
+      
+  <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.6.0/css/font-awesome.min.css" />
+
+
+    
+  
+
+  
+    
+      <link rel="stylesheet" href="/css/bootstrap.min.css" />
+    
+      <link rel="stylesheet" href="/css/bootstrap-social.css" />
+    
+      <link rel="stylesheet" href="/css/main.css" />
+    
+  
+
+  
+
+  
+
+  
+
+  <link rel="stylesheet" href="/css/apps.css?v=21" />
+  <style>
+    html,
+    body,
+    .container[role="main"],
+    .container[role="main"] .row,
+    .main-content {
+      background: #090d14 !important;
+      color: #dfe6f3 !important;
+    }
+    body,
+    h1, h2, h3, h4, h5, h6,
+    .navbar-custom,
+    .navbar-custom .navbar-brand,
+    .navbar-custom .nav li a {
+      font-family: Inter, "Segoe UI Variable", "Segoe UI", Arial, sans-serif !important;
+    }
+  </style>
+
+  
+
+    <!-- Facebook OpenGraph tags -->
+  
+
+  
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Wi-Fi Manner",
+    "description": "Wi-Fi Manner is a Windows workbench for WiFi Man capture devices. Discover and connect the device, visualize live Wi-Fi traffic, and analyze pcapng files offline with a protocol timeline and per-device connection states.",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Windows 10 version 1809 or later; Windows 11 (x64)",
+    "image": "https://xenkuo.github.io/img/apps/wifimanner-live-scan.png",
+    "screenshot": ["https://xenkuo.github.io/img/apps/wifimanner-live-scan.png","https://xenkuo.github.io/img/apps/wifimanner-airtime.png","https://xenkuo.github.io/img/apps/wifimanner-connection.png"],
+    "url": "https://xenkuo.github.io/apps/wifimanner/",
+    "downloadUrl": "https://apps.microsoft.com/detail/9NBT5F55QT68?utm_source=xenkuo.github.io&utm_medium=software_page&utm_campaign=wifimanner",
+    "isAccessibleForFree": true,
+    "featureList": ["Automatic discovery and connection to WiFi Man capture devices","Live capture visualization with channels, bands, and signal strength","Offline pcapng analysis with a layered 802.11 protocol timeline","Per-device connection state tracking from probe to EAPOL handshake","Filters for 2.4 GHz, 5 GHz, and 6 GHz networks in live scan","No telemetry; capture data stays on the device"],
+    
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://xenkuo.github.io/#organization"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://apps.microsoft.com/detail/9NBT5F55QT68?utm_source=xenkuo.github.io&utm_medium=software_page&utm_campaign=wifimanner"
+    }
+  }
+  </script>
+  
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      
+      {
+        "@type": "Question",
+        "name": "What does Wi-Fi Manner do with a WiFi Man device?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Wi-Fi Manner discovers WiFi Man on the local network, connects to it, and starts a live capture session. Frames are visualized in real time and can be saved for offline analysis."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Can I use Wi-Fi Manner without the hardware?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The live Wi-Fi scan works on any Windows machine with a Wi-Fi adapter and shows SSID, BSSID, channel, band, channel width, RSSI, and signal strength."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "What can I analyze in an offline capture?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can inspect pcapng files, follow the protocol timeline across 802.11 and upper-layer traffic, group frames by device, and track each station through probe, authentication, association, and EAPOL handshake."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Which features are free and which need the full-feature unlock?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Live scanning, device discovery, device connection, and live capture visualization are unrestricted. The protocol timeline and offline pcapng parsing have packet / connection limits until the full-feature unlock is activated."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "How do I unlock the full analysis features?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The full-feature unlock is available with the WiFi Man bundle on Taobao. See the shop listing for current pricing and terms."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Does Wi-Fi Manner upload my capture data?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Wi-Fi Manner has no telemetry and keeps capture data and settings on the local device."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Which Windows versions are supported?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Microsoft Store build targets x64 Windows 10 version 1809 or later and Windows 11."
+        }
+      }
+      
+    ]
+  }
+  </script>
+  
+
+  
+  <meta property="og:title" content="Wi-Fi Manner for Windows | Wi-Fi 6 Capture and 802.11 Analysis | Xenkuo Industry" />
+  
+
+   
+  <meta property="og:description" content="Wi-Fi Manner is a Windows workbench for WiFi Man capture devices. Discover and connect the device, visualize live Wi-Fi traffic, and analyze pcapng files offline with a protocol timeline and per-device connection states.">
+  
+
+  <meta property="og:site_name" content="Xenkuo Industry" />
+  <meta property="og:type" content="website" />
+
+  
+  <meta property="og:url" content="https://xenkuo.github.io/apps/wifimanner/" />
+  <link rel="canonical" href="https://xenkuo.github.io/apps/wifimanner/" />
+  
+
+  
+  <meta property="og:image" content="https://xenkuo.github.io/img/apps/wifimanner-live-scan.png" />
+  
+  <meta property="og:image:alt" content="Wi-Fi Manner live Wi-Fi scan showing access points, channels, and signal strength" />
+  
+  
+
+
+  <!-- Twitter summary cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  
+
+  
+  <meta name="twitter:title" content="Wi-Fi Manner for Windows | Wi-Fi 6 Capture and 802.11 Analysis | Xenkuo Industry" />
+  
+
+  
+  <meta name="twitter:description" content="Wi-Fi Manner is a Windows workbench for WiFi Man capture devices. Discover and connect the device, visualize live Wi-Fi traffic, and analyze pcapng files offline with a protocol timeline and per-device connection states.">
+  
+
+  
+  <meta name="twitter:image" content="https://xenkuo.github.io/img/apps/wifimanner-live-scan.png" />
+  
+  <meta name="twitter:image:alt" content="Wi-Fi Manner live Wi-Fi scan showing access points, channels, and signal strength" />
+  
+  
+
+  
+
+  
+
+</head>
+
+
+<body class="industry-page">
+
+  
+
+
+  <nav class="navbar navbar-default navbar-fixed-top navbar-custom">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#main-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button><a class="navbar-brand" href="https://xenkuo.github.io/">Xenkuo Industry</a></div>
+
+    <div class="collapse navbar-collapse" id="main-navbar">
+      <ul class="nav navbar-nav navbar-right">
+          <li class="navlinks-container">
+            <button class="navlinks-parent" type="button" aria-expanded="false" aria-haspopup="true">Products</button>
+            <div class="navlinks-children">
+              <a href="/apps/wifiman">WiFi Man</a>
+              <a href="/apps/wifimanner">Wi-Fi Manner</a>
+              <a href="/apps/mqtti">MQTTi</a>
+              <a href="/apps/comng-pro">comNG Pro</a>
+            </div>
+          </li>
+        
+          <li><a href="/aboutme">About Me</a></li></ul>
+    </div>
+
+	
+	<div class="avatar-container">
+	  <div class="avatar-img-border">
+	    <a href="https://xenkuo.github.io/">
+	      <img class="avatar-img" src="/img/apps/comng-pro-dark-key.png" />
+		</a>
+	  </div>
+	</div>
+	
+
+  </div>
+</nav>
+
+
+  <!-- TODO this file has become a mess, refactor it -->
+
+
+
+
+
+<header class="header-section ">
+
+<div class="intro-header no-img">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="page-heading">
+          <h1>Wi-Fi Manner</h1>
+		  
+		    
+            <hr class="small">
+            <span class="page-subheading">Wi-Fi Manner is a Windows workbench for WiFi Man capture devices. Discover and connect the device, visualize live Wi-Fi traffic, and analyze pcapng files offline with a protocol timeline and per-device connection states.</span>
+			
+		  
+		  
+		  
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</header>
+
+
+
+
+
+<div class="container" role="main">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+      <main class="detail-page">
+  <section class="detail-hero">
+    <div>
+      <p class="eyebrow">Wi-Fi Manner · WiFi Man companion · 802.11 capture and analysis · Windows</p>
+      <h1>See the capture.<br />Understand the failure.</h1>
+      <p>Discover a WiFi Man device on your network, connect, and watch live frames in real time. Then reopen the capture offline and follow each device through the protocol timeline.</p>
+      <a class="store-button" href="https://apps.microsoft.com/detail/9NBT5F55QT68?utm_source=xenkuo.github.io&amp;utm_medium=software_page&amp;utm_campaign=wifimanner" target="_blank" rel="noopener noreferrer">Get it from Microsoft Store <span aria-hidden="true">↗</span></a>
+    </div>
+    <img src="/img/apps/wifimanner-live-scan.png" alt="Wi-Fi Manner live Wi-Fi scan" />
+  </section>
+
+  <section class="feature-section">
+    <h2>Built around the WiFi Man workflow</h2>
+    <div class="feature-grid">
+      <div><strong>Auto discovery</strong><p>Find WiFi Man on the local network and connect without manual setup.</p></div>
+      <div><strong>Live capture</strong><p>Watch frames arrive in real time with channels, bands, and signal levels.</p></div>
+      <div><strong>Offline analysis</strong><p>Reopen pcapng files and inspect traffic without a live device.</p></div>
+      <div><strong>Connection states</strong><p>Follow each station from probe request through authentication, association, and EAPOL.</p></div>
+    </div>
+  </section>
+
+  <section class="gallery-grid">
+    <figure><img src="/img/apps/wifimanner-airtime.png" alt="Wi-Fi Manner airtime and protocol timeline" /><figcaption>Protocol timeline and airtime</figcaption></figure>
+    <figure><img src="/img/apps/wifimanner-connection.png" alt="Wi-Fi Manner device connection analysis" /><figcaption>Device connection analysis</figcaption></figure>
+  </section>
+
+  <section class="tier-section">
+    <h2>Free to capture, unlocked to go deeper</h2>
+    <p class="tier-intro">The hardware workflow is open to everyone. Only the deep offline analysis tools have limits.</p>
+    <div class="tier-grid">
+      <div class="tier-card">
+        <h3>Unrestricted</h3>
+        <ul>
+          <li>Live Wi-Fi scanning and band filters</li>
+          <li>WiFi Man device discovery</li>
+          <li>Device connection and control</li>
+          <li>Live capture visualization</li>
+        </ul>
+      </div>
+      <div class="tier-card tier-card--unlock">
+        <h3>Full-feature unlock</h3>
+        <ul>
+          <li>Unlimited protocol timeline</li>
+          <li>Unlimited offline pcapng parsing</li>
+          <li>Full per-device connection tracking</li>
+          <li>Large capture file analysis</li>
+        </ul>
+      </div>
+    </div>
+    <a class="store-button" href="https://item.taobao.com/item.htm?id=1064811923597&amp;utm_source=xenkuo.github.io&amp;utm_medium=software_page&amp;utm_campaign=wifimanner" target="_blank" rel="noopener noreferrer">View the WiFi Man bundle <span aria-hidden="true">↗</span></a>
+  </section>
+
+  <section class="faq-section">
+    <h2>Frequently asked questions</h2>
+    <div class="faq-list">
+      
+      <details>
+        <summary>What does Wi-Fi Manner do with a WiFi Man device?</summary>
+        <p>Wi-Fi Manner discovers WiFi Man on the local network, connects to it, and starts a live capture session. Frames are visualized in real time and can be saved for offline analysis.</p>
+      </details>
+      
+      <details>
+        <summary>Can I use Wi-Fi Manner without the hardware?</summary>
+        <p>Yes. The live Wi-Fi scan works on any Windows machine with a Wi-Fi adapter and shows SSID, BSSID, channel, band, channel width, RSSI, and signal strength.</p>
+      </details>
+      
+      <details>
+        <summary>What can I analyze in an offline capture?</summary>
+        <p>You can inspect pcapng files, follow the protocol timeline across 802.11 and upper-layer traffic, group frames by device, and track each station through probe, authentication, association, and EAPOL handshake.</p>
+      </details>
+      
+      <details>
+        <summary>Which features are free and which need the full-feature unlock?</summary>
+        <p>Live scanning, device discovery, device connection, and live capture visualization are unrestricted. The protocol timeline and offline pcapng parsing have packet / connection limits until the full-feature unlock is activated.</p>
+      </details>
+      
+      <details>
+        <summary>How do I unlock the full analysis features?</summary>
+        <p>The full-feature unlock is available with the WiFi Man bundle on Taobao. See the shop listing for current pricing and terms.</p>
+      </details>
+      
+      <details>
+        <summary>Does Wi-Fi Manner upload my capture data?</summary>
+        <p>No. Wi-Fi Manner has no telemetry and keeps capture data and settings on the local device.</p>
+      </details>
+      
+      <details>
+        <summary>Which Windows versions are supported?</summary>
+        <p>The Microsoft Store build targets x64 Windows 10 version 1809 or later and Windows 11.</p>
+      </details>
+      
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="More tools from Xenkuo Industry">
+  <h2>More from Xenkuo Industry</h2>
+  <div class="related-grid">
+    
+    <a class="related-card" href="/apps/wifiman/">
+      <strong>WiFi Man</strong>
+      <span>Wi-Fi 6 capture device</span>
+      <em>Explore →</em>
+    </a>
+    
+    
+    
+    <a class="related-card" href="/apps/mqtti/">
+      <strong>MQTTi</strong>
+      <span>MQTT 3.1.1 / 5.0 workbench</span>
+      <em>Explore →</em>
+    </a>
+    
+    
+    <a class="related-card" href="/apps/comng-pro/">
+      <strong>comNG Pro</strong>
+      <span>Serial debugging and analysis</span>
+      <em>Explore →</em>
+    </a>
+    
+  </div>
+</section>
+
+
+  <section class="detail-footer">
+    <h2>A complete capture and analysis workflow</h2>
+    <p>Wi-Fi Manner handles discovery, live capture, and offline analysis. WiFi Man provides the reliable Wi-Fi 6 radio behind it. Together they cover the path from radio frame to readable answer.</p>
+    <a class="store-button" href="/apps/wifiman/">Explore WiFi Man <span aria-hidden="true">→</span></a>
+  </section>
+</main>
+
+
+      
+    </div>
+
+
+  </div>
+
+
+
+</div>
+
+  <footer>
+  <div class="container beautiful-jekyll-footer">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <ul class="list-inline text-center footer-links"><li><a href="mailto:xenkuo@163.com" title="Email me"><span class="fa-stack fa-lg" aria-hidden="true">
+                    <i class="fa fa-circle fa-stack-2x"></i>
+                    <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
+                  </span>
+                  <span class="sr-only">Email me</span>
+                </a>
+          </li><li><a href="https://github.com/xenkuo" title="GitHub"><span class="fa-stack fa-lg" aria-hidden="true">
+                    <i class="fa fa-circle fa-stack-2x"></i>
+                    <i class="fa fa-github fa-stack-1x fa-inverse"></i>
+                  </span>
+                  <span class="sr-only">GitHub</span>
+                </a>
+          </li></ul>
+        <p class="copyright text-muted">
+          Xen
+          &nbsp;&bull;&nbsp;
+          2026
+
+          
+          &nbsp;&bull;&nbsp;
+          <a href="https://xenkuo.github.io/">xenkuo.github.io</a>
+          
+
+          
+        </p>
+        <!-- Please don't remove this, keep my open source work credited :) -->
+        <p class="theme-by text-muted">
+          Theme by
+          <a href="https://deanattali.com/beautiful-jekyll/">beautiful-jekyll</a>
+        </p>
+        
+        <p class="text-muted" style="font-size:11px;margin-top:8px;">
+          Interface review based on
+          <a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">unslop</a>
+          by Damir Sokolovsky, CC BY 4.0
+        </p>
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+  
+
+
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script>
+      	if (typeof jQuery == 'undefined') {
+          document.write('<script src="/js/jquery-1.11.2.min.js"></scr' + 'ipt>');
+      	}
+      </script>
+    
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script src="/js/bootstrap.min.js"></script>
+    
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script src="/js/main.js"></script>
+    
+  
+
+
+
+
+
+
+
+</body>
+
+</html>

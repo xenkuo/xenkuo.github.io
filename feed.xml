@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Xenkuo Industry</title>
+    <description>Wi-Fi 6 capture hardware and Windows tools for IoT and embedded developers: Wi-Fi analysis, MQTT client software, and serial debugging.</description>
+    <link>https://xenkuo.github.io/</link>
+    <atom:link href="https://xenkuo.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    
+      <item>
+        <title>comNG Introduction</title>
+        <description>
+          
+          Introduction comNGLang is a simple language defined by comNG, the purpose is to highlight log text without extra decorator chars. Thanks to monaco editor, it make this possible. Syntax We defined 10 tokens in comNGLang, each token has a regex to match certain character pattern and render this pattern with...
+        </description>
+        <pubDate>Sun, 04 Aug 2019 00:00:00 -0700</pubDate>
+        <link>https://xenkuo.github.io/2019-08-04-comNG-usage/</link>
+        <guid isPermaLink="true">https://xenkuo.github.io/2019-08-04-comNG-usage/</guid>
+      </item>
+    
+      <item>
+        <title>comNG Introduction</title>
+        <description>
+          
+          Introduction comNGLang is a simple language defined by comNG, the purpose is to highlight log text without extra decorator chars. Thanks to monaco editor, it make this possible. Syntax We defined 10 tokens in comNGLang, each token has a regex to match certain character pattern and render this pattern with...
+        </description>
+        <pubDate>Sat, 03 Aug 2019 00:00:00 -0700</pubDate>
+        <link>https://xenkuo.github.io/2019-08-03-comNGLang/</link>
+        <guid isPermaLink="true">https://xenkuo.github.io/2019-08-03-comNGLang/</guid>
+      </item>
+    
+      <item>
+        <title>comNG Licence and Buy</title>
+        <description>
+          
+          Licence Here is LICENCE of comNG: For personal projects (including personal commercial projects) and educational projects, comNG is free to use. In this case, you get a Free Licence. For any other projects, a Perpetual Licence needs to be purchased. Price of one copy perpetual licence is 10 U.S. dollar...
+        </description>
+        <pubDate>Fri, 02 Aug 2019 00:00:00 -0700</pubDate>
+        <link>https://xenkuo.github.io/2019-08-02-comNG-licence-buy/</link>
+        <guid isPermaLink="true">https://xenkuo.github.io/2019-08-02-comNG-licence-buy/</guid>
+      </item>
+    
+      <item>
+        <title>comNG Introduction</title>
+        <description>
+          
+          Design Principle the simpler, the better stable and professional modern UI and user friendly Introduction comNG focus on serialport communication and best on-site data explore. Yes, we created the word: on-site data explore. comNG implemented several features to help you explore log without copy it to other editors. These features...
+        </description>
+        <pubDate>Thu, 01 Aug 2019 00:00:00 -0700</pubDate>
+        <link>https://xenkuo.github.io/2019-08-01-comNG/</link>
+        <guid isPermaLink="true">https://xenkuo.github.io/2019-08-01-comNG/</guid>
+      </item>
+    
+      <item>
+        <title>Highlight 7 Introduction</title>
+        <description>
+          A browser add-on highlights the word you select - 
+          Introduction Highlight 7 is a browser add-on gives you better text browser experience. Now supports Firefox, maybe port it to Chrome and Edge later. If you wanna try it, search Highlight 7 on Firefox addon market. If you wanna contribute, take a loot at Github. To ease the operation, it...
+        </description>
+        <pubDate>Tue, 01 Jan 2019 00:00:00 -0800</pubDate>
+        <link>https://xenkuo.github.io/2019-01-01-Highlight-7/</link>
+        <guid isPermaLink="true">https://xenkuo.github.io/2019-01-01-Highlight-7/</guid>
+      </item>
+    
+  </channel>
+</rss>

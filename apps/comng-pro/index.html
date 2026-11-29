@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Beautiful Jekyll | MIT license | Copyright Dean Attali 2016 -->
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+
+  <title>comNG Pro - Xenkuo Industry</title>
+
+  <meta name="author" content="Xen" />
+
+  <meta name="description" content="comNG Pro is a Windows serial-port tool for embedded developers, with multi-tab sessions, Hex traffic, live charts, log highlighting, breakpoints, timestamps, and capture-to-file.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+
+  <link rel="alternate" type="application/rss+xml" title="Xenkuo Industry - Wi-Fi 6 capture hardware and Windows tools for IoT and embedded developers: Wi-Fi analysis, MQTT client software, and serial debugging." href="https://xenkuo.github.io/feed.xml" />
+
+  
+
+  
+
+  
+
+
+  
+    
+      
+  <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.6.0/css/font-awesome.min.css" />
+
+
+    
+  
+
+  
+    
+      <link rel="stylesheet" href="/css/bootstrap.min.css" />
+    
+      <link rel="stylesheet" href="/css/bootstrap-social.css" />
+    
+      <link rel="stylesheet" href="/css/main.css" />
+    
+  
+
+  
+
+  
+
+  
+
+  <link rel="stylesheet" href="/css/apps.css?v=21" />
+  <style>
+    html,
+    body,
+    .container[role="main"],
+    .container[role="main"] .row,
+    .main-content {
+      background: #090d14 !important;
+      color: #dfe6f3 !important;
+    }
+    body,
+    h1, h2, h3, h4, h5, h6,
+    .navbar-custom,
+    .navbar-custom .navbar-brand,
+    .navbar-custom .nav li a {
+      font-family: Inter, "Segoe UI Variable", "Segoe UI", Arial, sans-serif !important;
+    }
+  </style>
+
+  
+
+    <!-- Facebook OpenGraph tags -->
+  
+
+  
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "comNG Pro",
+    "description": "comNG Pro is a Windows serial-port tool for embedded developers, with multi-tab sessions, Hex traffic, live charts, log highlighting, breakpoints, timestamps, and capture-to-file.",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Windows 10 version 1809 or later; Windows 11 (x64)",
+    "image": "https://xenkuo.github.io/img/apps/comng-pro-single-panel.png",
+    "screenshot": ["https://xenkuo.github.io/img/apps/comng-pro-single-panel.png","https://xenkuo.github.io/img/apps/comng-pro-single-panel-hex.png","https://xenkuo.github.io/img/apps/comng-pro-dual-panel.png"],
+    "url": "https://xenkuo.github.io/apps/comng-pro/",
+    "downloadUrl": "https://apps.microsoft.com/detail/9PFHJR0XMQSR?utm_source=xenkuo.github.io&utm_medium=software_page&utm_campaign=comngpro",
+    "isAccessibleForFree": true,
+    "featureList": ["Multi-tab serial port sessions","Text and Hex traffic views with search and highlighting","Live charts for numeric serial data","comNGLang syntax highlighting, timestamps, and text-triggered breakpoints","Baud-rate, flow-control, and modem-signal configuration","Local-first data handling with no telemetry or advertising"],
+    
+    "inLanguage": ["en","zh-Hans"],
+    
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://xenkuo.github.io/#organization"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://apps.microsoft.com/detail/9PFHJR0XMQSR?utm_source=xenkuo.github.io&utm_medium=software_page&utm_campaign=comngpro"
+    }
+  }
+  </script>
+  
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      
+      {
+        "@type": "Question",
+        "name": "What is comNG Pro used for?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "comNG Pro is a serial-port tool for engineers who need to inspect device output, debug firmware, and analyze live serial logs."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Can I inspect binary serial data?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. comNG Pro can display serial traffic as text or hexadecimal and supports Hex receive and transmit."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Does comNG Pro collect or upload my serial data?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Store listing states that serial data and files stay on the device, with no account, telemetry, advertising, or crash reporting. The Store build contacts Microsoft Store services only for the optional Supporter add-on."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Does the Supporter add-on unlock features?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The optional Microsoft Store Supporter add-on supports continued development and does not unlock or restrict app features."
+        }
+      },
+      
+      {
+        "@type": "Question",
+        "name": "Which Windows versions are supported?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Microsoft Store version supports x64 Windows 10 version 1809 or later and Windows 11."
+        }
+      }
+      
+    ]
+  }
+  </script>
+  
+
+  
+  <meta property="og:title" content="comNG Pro for Windows | Xenkuo Industry" />
+  
+
+   
+  <meta property="og:description" content="comNG Pro is a Windows serial-port tool for embedded developers, with multi-tab sessions, Hex traffic, live charts, log highlighting, breakpoints, timestamps, and capture-to-file.">
+  
+
+  <meta property="og:site_name" content="Xenkuo Industry" />
+  <meta property="og:type" content="website" />
+
+  
+  <meta property="og:url" content="https://xenkuo.github.io/apps/comng-pro/" />
+  <link rel="canonical" href="https://xenkuo.github.io/apps/comng-pro/" />
+  
+
+  
+  <meta property="og:image" content="https://xenkuo.github.io/img/apps/comng-pro-single-panel.png" />
+  
+  <meta property="og:image:alt" content="comNG Pro serial port tool showing a single-panel log and Hex workspace" />
+  
+  
+
+
+  <!-- Twitter summary cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  
+
+  
+  <meta name="twitter:title" content="comNG Pro for Windows | Xenkuo Industry" />
+  
+
+  
+  <meta name="twitter:description" content="comNG Pro is a Windows serial-port tool for embedded developers, with multi-tab sessions, Hex traffic, live charts, log highlighting, breakpoints, timestamps, and capture-to-file.">
+  
+
+  
+  <meta name="twitter:image" content="https://xenkuo.github.io/img/apps/comng-pro-single-panel.png" />
+  
+  <meta name="twitter:image:alt" content="comNG Pro serial port tool showing a single-panel log and Hex workspace" />
+  
+  
+
+  
+
+  
+
+</head>
+
+
+<body class="industry-page">
+
+  
+
+
+  <nav class="navbar navbar-default navbar-fixed-top navbar-custom">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#main-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button><a class="navbar-brand" href="https://xenkuo.github.io/">Xenkuo Industry</a></div>
+
+    <div class="collapse navbar-collapse" id="main-navbar">
+      <ul class="nav navbar-nav navbar-right">
+          <li class="navlinks-container">
+            <button class="navlinks-parent" type="button" aria-expanded="false" aria-haspopup="true">Products</button>
+            <div class="navlinks-children">
+              <a href="/apps/wifiman">WiFi Man</a>
+              <a href="/apps/wifimanner">Wi-Fi Manner</a>
+              <a href="/apps/mqtti">MQTTi</a>
+              <a href="/apps/comng-pro">comNG Pro</a>
+            </div>
+          </li>
+        
+          <li><a href="/aboutme">About Me</a></li></ul>
+    </div>
+
+	
+	<div class="avatar-container">
+	  <div class="avatar-img-border">
+	    <a href="https://xenkuo.github.io/">
+	      <img class="avatar-img" src="/img/apps/comng-pro-dark-key.png" />
+		</a>
+	  </div>
+	</div>
+	
+
+  </div>
+</nav>
+
+
+  <!-- TODO this file has become a mess, refactor it -->
+
+
+
+
+
+<header class="header-section ">
+
+<div class="intro-header no-img">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="page-heading">
+          <h1>comNG Pro</h1>
+		  
+		    
+            <hr class="small">
+            <span class="page-subheading">comNG Pro is a Windows serial-port tool for embedded developers, with multi-tab sessions, Hex traffic, live charts, log highlighting, breakpoints, timestamps, and capture-to-file.</span>
+			
+		  
+		  
+		  
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</header>
+
+
+
+
+
+<div class="container" role="main">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+      <main class="detail-page">
+  <section class="detail-hero">
+    <div>
+      <p class="eyebrow">comNG Pro · Serial engineering · IoT devices · Windows</p>
+      <h1>Explore on-site data.<br />Keep every detail visible.</h1>
+      <p>A serial-port workbench for firmware debugging, device communication,
+      Hex analysis, live logs, and on-site data exploration.</p>
+      <a class="store-button" href="https://apps.microsoft.com/detail/9PFHJR0XMQSR?utm_source=xenkuo.github.io&amp;utm_medium=software_page&amp;utm_campaign=comngpro" target="_blank" rel="noopener noreferrer">Get it from Microsoft Store <span aria-hidden="true">↗</span></a>
+    </div>
+    <img src="/img/apps/comng-pro-single-panel.png" alt="comNG Pro single-panel interface" />
+  </section>
+
+  <section class="feature-section">
+    <h2>Power tools for serial work</h2>
+    <div class="feature-grid">
+      <div><strong>Multiple views</strong><p>Use tabs and instances to organize separate serial sessions and investigations.</p></div>
+      <div><strong>Text exploration</strong><p>Highlight, search, timestamp, sign, and breakpoint on incoming text.</p></div>
+      <div><strong>Hex workflow</strong><p>Inspect binary data and receive or send hexadecimal payloads with a dedicated Hex mode.</p></div>
+      <div><strong>Built-in visualization</strong><p>Turn streamed device data into charts and readable on-site diagnostics.</p></div>
+    </div>
+  </section>
+
+  <section class="gallery-grid">
+    <figure><img src="/img/apps/comng-pro-single-panel-hex.png" alt="comNG Pro single-panel Hex view" /><figcaption>Hex analysis</figcaption></figure>
+    <figure><img src="/img/apps/comng-pro-dual-panel.png" alt="comNG Pro dual-panel interface" /><figcaption>Dual-panel workspace</figcaption></figure>
+  </section>
+
+  <section class="faq-section">
+    <h2>Frequently asked questions</h2>
+    <div class="faq-list">
+      
+      <details>
+        <summary>What is comNG Pro used for?</summary>
+        <p>comNG Pro is a serial-port tool for engineers who need to inspect device output, debug firmware, and analyze live serial logs.</p>
+      </details>
+      
+      <details>
+        <summary>Can I inspect binary serial data?</summary>
+        <p>Yes. comNG Pro can display serial traffic as text or hexadecimal and supports Hex receive and transmit.</p>
+      </details>
+      
+      <details>
+        <summary>Does comNG Pro collect or upload my serial data?</summary>
+        <p>The Store listing states that serial data and files stay on the device, with no account, telemetry, advertising, or crash reporting. The Store build contacts Microsoft Store services only for the optional Supporter add-on.</p>
+      </details>
+      
+      <details>
+        <summary>Does the Supporter add-on unlock features?</summary>
+        <p>No. The optional Microsoft Store Supporter add-on supports continued development and does not unlock or restrict app features.</p>
+      </details>
+      
+      <details>
+        <summary>Which Windows versions are supported?</summary>
+        <p>The Microsoft Store version supports x64 Windows 10 version 1809 or later and Windows 11.</p>
+      </details>
+      
+    </div>
+  </section>
+
+  <section class="related-section" aria-label="More tools from Xenkuo Industry">
+  <h2>More from Xenkuo Industry</h2>
+  <div class="related-grid">
+    
+    <a class="related-card" href="/apps/wifiman/">
+      <strong>WiFi Man</strong>
+      <span>Wi-Fi 6 capture device</span>
+      <em>Explore →</em>
+    </a>
+    
+    
+    <a class="related-card" href="/apps/wifimanner/">
+      <strong>Wi-Fi Manner</strong>
+      <span>Live capture and 802.11 analysis</span>
+      <em>Explore →</em>
+    </a>
+    
+    
+    <a class="related-card" href="/apps/mqtti/">
+      <strong>MQTTi</strong>
+      <span>MQTT 3.1.1 / 5.0 workbench</span>
+      <em>Explore →</em>
+    </a>
+    
+    
+  </div>
+</section>
+
+
+  <section class="detail-footer">
+    <h2>Common serial tools, thoughtfully combined</h2>
+    <p>Baud-rate control, flow control, modem signals, receive timestamps, text transmit,
+    log files, drag-and-drop capture, comNGLang syntax, and customizable themes.</p>
+  </section>
+</main>
+
+
+      
+    </div>
+
+
+  </div>
+
+
+
+</div>
+
+  <footer>
+  <div class="container beautiful-jekyll-footer">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <ul class="list-inline text-center footer-links"><li><a href="mailto:xenkuo@163.com" title="Email me"><span class="fa-stack fa-lg" aria-hidden="true">
+                    <i class="fa fa-circle fa-stack-2x"></i>
+                    <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
+                  </span>
+                  <span class="sr-only">Email me</span>
+                </a>
+          </li><li><a href="https://github.com/xenkuo" title="GitHub"><span class="fa-stack fa-lg" aria-hidden="true">
+                    <i class="fa fa-circle fa-stack-2x"></i>
+                    <i class="fa fa-github fa-stack-1x fa-inverse"></i>
+                  </span>
+                  <span class="sr-only">GitHub</span>
+                </a>
+          </li></ul>
+        <p class="copyright text-muted">
+          Xen
+          &nbsp;&bull;&nbsp;
+          2026
+
+          
+          &nbsp;&bull;&nbsp;
+          <a href="https://xenkuo.github.io/">xenkuo.github.io</a>
+          
+
+          
+        </p>
+        <!-- Please don't remove this, keep my open source work credited :) -->
+        <p class="theme-by text-muted">
+          Theme by
+          <a href="https://deanattali.com/beautiful-jekyll/">beautiful-jekyll</a>
+        </p>
+        
+        <p class="text-muted" style="font-size:11px;margin-top:8px;">
+          Interface review based on
+          <a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">unslop</a>
+          by Damir Sokolovsky, CC BY 4.0
+        </p>
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+  
+
+
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script>
+      	if (typeof jQuery == 'undefined') {
+          document.write('<script src="/js/jquery-1.11.2.min.js"></scr' + 'ipt>');
+      	}
+      </script>
+    
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script src="/js/bootstrap.min.js"></script>
+    
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script src="/js/main.js"></script>
+    
+  
+
+
+
+
+
+
+
+</body>
+
+</html>

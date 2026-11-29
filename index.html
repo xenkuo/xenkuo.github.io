@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Beautiful Jekyll | MIT license | Copyright Dean Attali 2016 -->
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+
+  <title>Xenkuo Industry - Wi-Fi 6 capture hardware and Windows tools for IoT and embedded developers: Wi-Fi analysis, MQTT client software, and serial debugging.</title>
+
+  <meta name="author" content="Xen" />
+
+  <meta name="description" content="Windows engineering tools for IoT and embedded developers: Wi-Fi 6 capture hardware and analysis, MQTT integrations, and serial debugging.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+
+  <link rel="alternate" type="application/rss+xml" title="Xenkuo Industry - Wi-Fi 6 capture hardware and Windows tools for IoT and embedded developers: Wi-Fi analysis, MQTT client software, and serial debugging." href="https://xenkuo.github.io/feed.xml" />
+
+  
+
+  
+
+  
+
+
+  
+    
+      
+  <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.6.0/css/font-awesome.min.css" />
+
+
+    
+  
+
+  
+    
+      <link rel="stylesheet" href="/css/bootstrap.min.css" />
+    
+      <link rel="stylesheet" href="/css/bootstrap-social.css" />
+    
+      <link rel="stylesheet" href="/css/main.css" />
+    
+  
+
+  
+
+  
+
+  
+
+  <link rel="stylesheet" href="/css/apps.css?v=21" />
+  <style>
+    html,
+    body,
+    .container[role="main"],
+    .container[role="main"] .row,
+    .main-content {
+      background: #090d14 !important;
+      color: #dfe6f3 !important;
+    }
+    body,
+    h1, h2, h3, h4, h5, h6,
+    .navbar-custom,
+    .navbar-custom .navbar-brand,
+    .navbar-custom .nav li a {
+      font-family: Inter, "Segoe UI Variable", "Segoe UI", Arial, sans-serif !important;
+    }
+  </style>
+
+  
+
+    <!-- Facebook OpenGraph tags -->
+  
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://xenkuo.github.io/#organization",
+        "name": "Xenkuo Industry",
+        "description": "Wi-Fi 6 capture hardware and Windows tools for IoT and embedded developers: Wi-Fi analysis, MQTT client software, and serial debugging.",
+        "url": "https://xenkuo.github.io/",
+        "logo": "https://xenkuo.github.io/img/apps/comng-pro-dark-key.png",
+        "sameAs": ["https://github.com/xenkuo"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://xenkuo.github.io/#website",
+        "name": "Xenkuo Industry",
+        "url": "https://xenkuo.github.io/",
+        "publisher": { "@id": "https://xenkuo.github.io/#organization" }
+      }
+    ]
+  }
+  </script>
+  
+
+  
+
+  
+
+  
+  <meta property="og:title" content="Xenkuo Industry | Wi-Fi Capture, MQTT and Embedded Developer Tools" />
+  
+
+   
+  <meta property="og:description" content="Windows engineering tools for IoT and embedded developers: Wi-Fi 6 capture hardware and analysis, MQTT integrations, and serial debugging.">
+  
+
+  <meta property="og:site_name" content="Xenkuo Industry" />
+  <meta property="og:type" content="website" />
+
+  
+  <meta property="og:url" content="https://xenkuo.github.io/" />
+  <link rel="canonical" href="https://xenkuo.github.io/" />
+  
+
+  
+  <meta property="og:image" content="https://xenkuo.github.io/img/apps/wifiman-hero.png" />
+  
+  <meta property="og:image:alt" content="WiFi Man Wi-Fi 6 capture device" />
+  
+  
+
+
+  <!-- Twitter summary cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  
+
+  
+  <meta name="twitter:title" content="Xenkuo Industry | Wi-Fi Capture, MQTT and Embedded Developer Tools" />
+  
+
+  
+  <meta name="twitter:description" content="Windows engineering tools for IoT and embedded developers: Wi-Fi 6 capture hardware and analysis, MQTT integrations, and serial debugging.">
+  
+
+  
+  <meta name="twitter:image" content="https://xenkuo.github.io/img/apps/wifiman-hero.png" />
+  
+  <meta name="twitter:image:alt" content="WiFi Man Wi-Fi 6 capture device" />
+  
+  
+
+  
+
+  
+
+</head>
+
+
+<body class="industry-page">
+
+  
+
+
+  <nav class="navbar navbar-default navbar-fixed-top navbar-custom">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#main-navbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button><a class="navbar-brand" href="https://xenkuo.github.io/">Xenkuo Industry</a></div>
+
+    <div class="collapse navbar-collapse" id="main-navbar">
+      <ul class="nav navbar-nav navbar-right">
+          <li class="navlinks-container">
+            <button class="navlinks-parent" type="button" aria-expanded="false" aria-haspopup="true">Products</button>
+            <div class="navlinks-children">
+              <a href="/apps/wifiman">WiFi Man</a>
+              <a href="/apps/wifimanner">Wi-Fi Manner</a>
+              <a href="/apps/mqtti">MQTTi</a>
+              <a href="/apps/comng-pro">comNG Pro</a>
+            </div>
+          </li>
+        
+          <li><a href="/aboutme">About Me</a></li></ul>
+    </div>
+
+	
+	<div class="avatar-container">
+	  <div class="avatar-img-border">
+	    <a href="https://xenkuo.github.io/">
+	      <img class="avatar-img" src="/img/apps/comng-pro-dark-key.png" />
+		</a>
+	  </div>
+	</div>
+	
+
+  </div>
+</nav>
+
+
+  <!-- TODO this file has become a mess, refactor it -->
+
+
+
+
+
+<header class="header-section ">
+
+<div class="intro-header no-img">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <div class="page-heading">
+          <h1>Xenkuo Industry</h1>
+		  
+		    
+            <hr class="small">
+            <span class="page-subheading">Windows engineering tools for IoT and embedded developers: Wi-Fi 6 capture hardware and analysis, MQTT integrations, and serial debugging.</span>
+			
+		  
+		  
+		  
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</header>
+
+
+
+
+
+<div class="container" role="main">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+      <main class="app-showcase">
+  <section class="showcase-hero">
+    <h1>Tools for IOT Industry</h1>
+    <p class="hero-copy">
+      Wi-Fi 6 capture hardware and a complete analysis workflow, plus desktop software
+      for MQTT integration, serial debugging, firmware testing, and wireless analysis.
+    </p>
+  </section>
+
+  <section class="project-grid" aria-label="Featured applications and devices">
+    <article class="project-card project-card--wifiman">
+      <a class="project-visual" href="/apps/wifiman/" aria-label="View WiFi Man">
+        <img src="/img/apps/wifiman-hero.png" alt="WiFi Man Wi-Fi 6 capture device">
+      </a>
+      <div class="project-card__body">
+        <p class="project-kicker">Wi-Fi 6 capture device · Hardware</p>
+        <h2><a href="/apps/wifiman/">WiFi Man</a></h2>
+        <p>A dedicated Wi-Fi 6 capture device with monitor mode, Radiotap headers, and noise-floor data. One cable to Wireshark or Wi-Fi Manner, at under ¥1,000 for the bundle.</p>
+        <a class="project-link" href="/apps/wifiman/">Explore WiFi Man <span>→</span></a>
+        <a class="store-link" href="https://item.taobao.com/item.htm?id=1064811923597&utm_source=xenkuo.github.io&utm_medium=homepage&utm_campaign=wifiman" target="_blank" rel="noopener noreferrer">View on Taobao <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="project-card project-card--wifimanner">
+      <a class="project-visual" href="/apps/wifimanner/" aria-label="View Wi-Fi Manner">
+        <img src="/img/apps/wifimanner-live-scan.png" alt="Wi-Fi Manner live Wi-Fi scan">
+      </a>
+      <div class="project-card__body">
+        <p class="project-kicker">Wi-Fi analysis · Windows</p>
+        <h2><a href="/apps/wifimanner/">Wi-Fi Manner</a></h2>
+        <p>Discover and connect WiFi Man, watch live captures, and analyze pcapng files offline with a protocol timeline and per-device connection states.</p>
+        <a class="project-link" href="/apps/wifimanner/">Explore Wi-Fi Manner <span>→</span></a>
+        <a class="store-link" href="https://apps.microsoft.com/detail/9NBT5F55QT68?utm_source=xenkuo.github.io&utm_medium=homepage&utm_campaign=wifimanner" target="_blank" rel="noopener noreferrer">Get it from Microsoft Store <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="project-card project-card--mqtti">
+      <a class="project-visual" href="/apps/mqtti/" aria-label="View MQTTi">
+        <img src="/img/apps/dark-session.png" alt="MQTTi desktop session">
+      </a>
+      <div class="project-card__body">
+        <p class="project-kicker">MQTT workbench · Windows</p>
+        <h2><a href="/apps/mqtti/">MQTTi</a></h2>
+        <p>MQTT 3.1.1 and 5.0 client with multi-broker sessions, a searchable message timeline, flexible payload formats, and publish favorites.</p>
+        <a class="project-link" href="/apps/mqtti/">Explore MQTTi <span>→</span></a>
+        <a class="store-link" href="https://apps.microsoft.com/detail/9MW8721JW63G?utm_source=xenkuo.github.io&utm_medium=homepage&utm_campaign=mqtti" target="_blank" rel="noopener noreferrer">Get it from Microsoft Store <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="project-card project-card--comng">
+      <a class="project-visual" href="/apps/comng-pro/" aria-label="View comNG Pro">
+        <img src="/img/apps/comng-pro-single-panel.png" alt="comNG Pro single-panel interface">
+      </a>
+      <div class="project-card__body">
+        <p class="project-kicker">Serial analysis · Windows</p>
+        <h2><a href="/apps/comng-pro/">comNG Pro</a></h2>
+        <p>Multi-tab serial sessions, live Hex inspection, log highlighting, charts, and firmware-focused diagnostics.</p>
+        <a class="project-link" href="/apps/comng-pro/">Explore comNG Pro <span>→</span></a>
+        <a class="store-link" href="https://apps.microsoft.com/detail/9PFHJR0XMQSR?utm_source=xenkuo.github.io&utm_medium=homepage&utm_campaign=comngpro" target="_blank" rel="noopener noreferrer">Get it from Microsoft Store <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+  </section>
+</main>
+
+
+      
+    </div>
+
+
+  </div>
+
+
+
+</div>
+
+  <footer>
+  <div class="container beautiful-jekyll-footer">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+        <ul class="list-inline text-center footer-links"><li><a href="mailto:xenkuo@163.com" title="Email me"><span class="fa-stack fa-lg" aria-hidden="true">
+                    <i class="fa fa-circle fa-stack-2x"></i>
+                    <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
+                  </span>
+                  <span class="sr-only">Email me</span>
+                </a>
+          </li><li><a href="https://github.com/xenkuo" title="GitHub"><span class="fa-stack fa-lg" aria-hidden="true">
+                    <i class="fa fa-circle fa-stack-2x"></i>
+                    <i class="fa fa-github fa-stack-1x fa-inverse"></i>
+                  </span>
+                  <span class="sr-only">GitHub</span>
+                </a>
+          </li></ul>
+        <p class="copyright text-muted">
+          Xen
+          &nbsp;&bull;&nbsp;
+          2026
+
+          
+          &nbsp;&bull;&nbsp;
+          <a href="https://xenkuo.github.io/">xenkuo.github.io</a>
+          
+
+          
+        </p>
+        <!-- Please don't remove this, keep my open source work credited :) -->
+        <p class="theme-by text-muted">
+          Theme by
+          <a href="https://deanattali.com/beautiful-jekyll/">beautiful-jekyll</a>
+        </p>
+        
+        <p class="text-muted" style="font-size:11px;margin-top:8px;">
+          Interface review based on
+          <a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">unslop</a>
+          by Damir Sokolovsky, CC BY 4.0
+        </p>
+        
+      </div>
+    </div>
+  </div>
+</footer>
+
+  
+
+
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script>
+      	if (typeof jQuery == 'undefined') {
+          document.write('<script src="/js/jquery-1.11.2.min.js"></scr' + 'ipt>');
+      	}
+      </script>
+    
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script src="/js/bootstrap.min.js"></script>
+    
+  
+    <!-- doing something a bit funky here because I want to be careful not to include JQuery twice! -->
+    
+      <script src="/js/main.js"></script>
+    
+  
+
+
+
+
+
+
+
+</body>
+
+</html>
