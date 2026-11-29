@@ -18,8 +18,6 @@ jobs:
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
       - name: Build Jekyll with GitHub Pages environment
         uses: actions/jekyll-build-pages@v1
@@ -27,19 +25,14 @@ jobs:
           source: ./
           destination: ./_site
 
+      - name: Add nojekyll marker
+        run: touch _site/.nojekyll
+
       - name: Publish build to edgeone-dist branch
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          cp _config.yml /tmp/_config.yml.bak 2>/dev/null || true
-          find . -mindepth 1 -maxdepth 1 ! -name '_site' ! -name '.git' -exec rm -rf {} +
-          cp -R _site/. .
-          rm -rf _site
-          touch .nojekyll
-          git add -A
-          if git diff --cached --quiet; then
-            echo "No changes to publish"
-          else
-            git commit -m "Publish static build for EdgeOne Pages"
-            git push -f origin HEAD:edgeone-dist
-          fi
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          publish_branch: edgeone-dist
+          force_orphan: true
+          commit_message: "Publish static build for EdgeOne Pages"
